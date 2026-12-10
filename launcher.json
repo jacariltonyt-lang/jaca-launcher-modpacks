@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v2.0.0/JacaLauncher-Setup-2.0.0.exe",
-  "notes": "Jaca Launcher 2.0.0 — modpacks do GitHub com um clique, login Microsoft ou visitante, qualquer versão vanilla."
+  "version": "2.0.1",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v2.0.1/JacaLauncher-Setup-2.0.1.exe",
+  "notes": "Jaca Launcher 2.0.1 — correção de performance: RAM padrão 6 GB, flags G1GC e verificação rápida dos mods."
 }
