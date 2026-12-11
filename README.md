@@ -35,7 +35,7 @@ para todos os usuários. O arquivo precisa se chamar `background.png`.
 
 | Modpack | Versão | Minecraft | Loader |
 | --- | --- | --- | --- |
-| Reincarnação dos colegas | 0.3.2 | 1.21.1 | NeoForge 21.1.268 |
+| Reincarnação dos colegas | 0.3.3 | 1.21.1 | NeoForge 21.1.268 |
 
 Nada aqui contém segredos: o repositório é público de propósito, para que o
 download funcione sem autenticação.
