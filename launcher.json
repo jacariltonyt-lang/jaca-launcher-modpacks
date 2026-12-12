@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.1.0/JacaLauncher-Setup-3.1.0.exe",
-  "notes": "Jaca Launcher 3.1 — cada modpack com a sua pasta própria (mods e mundos separados, sem apagar nada ao trocar de modpack). Quem já jogava continua na mesma pasta, com os mundos no mesmo lugar."
+  "version": "3.2.0",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.2.0/JacaLauncher-Setup-3.2.0.exe",
+  "notes": "Jaca Launcher 3.2 — Java automático: ao apertar Jogar, se não houver Java adequado no PC, o launcher baixa sozinho o Java certo pra versão do Minecraft (21 pra 1.21.1, 25 pras versões novas), com barra de progresso. Ninguém precisa instalar Java na mão; só baixa uma vez por versão do Java."
 }
