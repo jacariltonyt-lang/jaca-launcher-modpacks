@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.4.0/JacaLauncher-Setup-3.4.0.exe",
-  "notes": "Monte seu próprio pack: biblioteca de mods do Modrinth no launcher, com NeoForge, Forge ou Fabric, dependências automáticas e instalador mais leve."
+  "version": "3.4.1",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.4.1/JacaLauncher-Setup-3.4.1.exe",
+  "notes": "Correção do login Microsoft: agora abre no navegador padrão do sistema, sem aba branca, com confirmação ao concluir."
 }
