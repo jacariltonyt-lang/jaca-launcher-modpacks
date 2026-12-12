@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T16:49:17Z",
+  "updated_at": "2026-12-12T16:57:54Z",
   "modpacks": [
     {
       "id": "github:v0.3.3",
@@ -23,7 +23,7 @@
       "name": "Aventuras e Desventuras dos Colegas",
       "version": "1.10.0",
       "tag": "aventuras-v1.10.0",
-      "description": "Aventuras e Desventuras dos Colegas 1.10.0 — Minecraft 1.21.1, NeoForge 21.1.268, 102 mods. Mundo novo nasce JA dentro da vila medieval da Cidade do Spawn (casas e predios medievais, mercado, muralha, hortas, curral com animais, moradores, guardas e lojistas NPC que compram e vendem por moedas da guilda), sem teleporte. Pontos da arvore de classe e de atributos distribuiveis de verdade (tecla K). Escolher uma classe trava as outras quests de classe; respec reabre. Inventario facil: scroll transfere, botao organiza, deposita/retira do bau, shift arrastando (Mouse Tweaks + Inventory Profiles Next). Livros-guia Patchouli por sistema (guilda, forja, raridades, armas, magias, aldeoes, dimensoes, exploracao). Forja mais dificil: mais chance de falha e mais marteladas; Mitico so netherita e minerio topo de linha (gravitita, black steel), diamante ate Lendario, acerto de 97%+ rola 60/40. Vilas do mundo sao medievais (CTOV + Towns and Towers), sem casa padrao vanilla. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
+      "description": "Aventuras e Desventuras dos Colegas 1.10.0 — Minecraft 1.21.1, NeoForge 21.1.268, 103 mods. Mundo novo nasce JA dentro da vila medieval da Cidade do Spawn (casas e predios medievais, mercado, muralha, hortas, curral com animais, moradores, guardas e lojistas NPC que compram e vendem por moedas da guilda), sem teleporte. Pontos da arvore de classe e de atributos distribuiveis de verdade (tecla K). Escolher uma classe trava as outras quests de classe; respec reabre. Inventario facil: scroll transfere, botao organiza, deposita/retira do bau, shift arrastando (Mouse Tweaks + Inventory Profiles Next). Livros-guia Patchouli por sistema (guilda, forja, raridades, armas, magias, aldeoes, dimensoes, exploracao). Forja mais dificil: mais chance de falha e mais marteladas; Mitico so netherita e minerio topo de linha (gravitita, black steel), diamante ate Lendario, acerto de 97%+ rola 60/40. Vilas do mundo sao medievais (CTOV + Towns and Towers), sem casa padrao vanilla. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
