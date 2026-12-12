@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T07:42:28Z",
+  "updated_at": "2026-12-12T08:37:46Z",
   "modpacks": [
     {
       "id": "github:v0.3.3",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.3/Reincarnacao-dos-colegas-overrides-0.3.3.zip"
     },
     {
-      "id": "github:aventuras-v1.7.1",
+      "id": "github:aventuras-v1.8.0",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.7.1",
-      "tag": "aventuras-v1.7.1",
-      "description": "Aventuras e Desventuras dos Colegas 1.7.1 — Minecraft 1.21.1, NeoForge 21.1.268, 91 mods. Todo mundo novo nasce na Cidade do Spawn, com Guilda de Aventureiros e lojas de equipamentos basicos, comida e suprimentos em volta da praca. RPG com 9 classes e árvores de progressão, distribuição livre de atributos (Força, Agilidade, Vitalidade, Inteligência e Sorte), monstros mais fortes longe do spawn, dungeons por rank (E a S), vilas protegidas, economia com moedas da guilda, lojas nas cidades, forja com marteladas (aqueça o metal, martele no ritmo na bigorna de forja — um pulso de partículas brancas marca o momento certo de bater — e a qualidade define o tier-alvo do equipamento, de Comum a Mítico, e a sorte confirma o tier ou derruba um nível (60% a 90% de chance conforme a nota); a guilda compra peça forjada), duas dimensões novas (The Aether, reino celestial de ilhas flutuantes com dungeons e chefões, e a Otherside do Deeper and Darker, dimensão sombria além do Deep Dark; monstros de lá já nascem mais fortes e a guilda compra os drops), Nature's Compass para encontrar biomas, itens Únicos de chefão e ranking de Poder no TAB e na guilda. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
+      "version": "1.8.0",
+      "tag": "aventuras-v1.8.0",
+      "description": "Aventuras e Desventuras dos Colegas 1.8.0 — Minecraft 1.21.1, NeoForge 21.1.268, 94 mods. Todo mundo novo nasce na Cidade do Spawn, com Guilda de Aventureiros e lojas de equipamentos basicos, comida e suprimentos em volta da praca. RPG com 9 classes e árvores de progressão, distribuição livre de atributos (Força, Agilidade, Vitalidade, Inteligência e Sorte), monstros mais fortes longe do spawn, dungeons por rank (E a S), vilas protegidas, economia com moedas da guilda, lojas nas cidades, forja do Overgeared (blueprint, metal quente e martelada na bigorna seguindo o desenho; a qualidade vira o tier do equipamento, de Comum a Mítico, e acerto de 97% ou mais rola 60% Mítico / 40% Lendário; a guilda compra peça forjada pelo tier), aldeões com histórias, quests com escolhas, companheiros recrutáveis e quadro de contratos nas vilas pagando em moedas da guilda (Mebahel's RPG), duas dimensões novas (The Aether, reino celestial de ilhas flutuantes com dungeons e chefões, e a Otherside do Deeper and Darker, dimensão sombria além do Deep Dark; monstros de lá já nascem mais fortes e a guilda compra os drops), Nature's Compass para encontrar biomas, itens Únicos de chefão e ranking de Poder no TAB e na guilda. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.7.1/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.7.1/Aventuras-e-Desventuras-mods-1.7.1.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.7.1/Aventuras-e-Desventuras-overrides-1.7.1.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.8.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.8.0/Aventuras-e-Desventuras-mods-1.8.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.8.0/Aventuras-e-Desventuras-overrides-1.8.0.zip"
     }
   ]
 }
