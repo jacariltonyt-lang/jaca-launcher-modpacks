@@ -36,7 +36,7 @@ para todos os usuários. O arquivo precisa se chamar `background.png`.
 | Modpack | Versão | Minecraft | Loader |
 | --- | --- | --- | --- |
 | Reincarnação dos colegas | 0.3.3 | 1.21.1 | NeoForge 21.1.268 |
-| Aventuras e Desventuras dos Colegas | 1.6.3 | 1.21.1 | NeoForge 21.1.268 |
+| Aventuras e Desventuras dos Colegas | 1.6.4 | 1.21.1 | NeoForge 21.1.268 |
 
 Nada aqui contém segredos: o repositório é público de propósito, para que o
 download funcione sem autenticação.
