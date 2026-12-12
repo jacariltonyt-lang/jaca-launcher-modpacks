@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T16:57:54Z",
+  "updated_at": "2026-12-12T17:57:54Z",
   "modpacks": [
     {
       "id": "github:v0.3.3",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.3/Reincarnacao-dos-colegas-overrides-0.3.3.zip"
     },
     {
-      "id": "github:aventuras-v1.10.0",
+      "id": "github:aventuras-v1.11.0",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.10.0",
-      "tag": "aventuras-v1.10.0",
-      "description": "Aventuras e Desventuras dos Colegas 1.10.0 — Minecraft 1.21.1, NeoForge 21.1.268, 103 mods. Mundo novo nasce JA dentro da vila medieval da Cidade do Spawn (casas e predios medievais, mercado, muralha, hortas, curral com animais, moradores, guardas e lojistas NPC que compram e vendem por moedas da guilda), sem teleporte. Pontos da arvore de classe e de atributos distribuiveis de verdade (tecla K). Escolher uma classe trava as outras quests de classe; respec reabre. Inventario facil: scroll transfere, botao organiza, deposita/retira do bau, shift arrastando (Mouse Tweaks + Inventory Profiles Next). Livros-guia Patchouli por sistema (guilda, forja, raridades, armas, magias, aldeoes, dimensoes, exploracao). Forja mais dificil: mais chance de falha e mais marteladas; Mitico so netherita e minerio topo de linha (gravitita, black steel), diamante ate Lendario, acerto de 97%+ rola 60/40. Vilas do mundo sao medievais (CTOV + Towns and Towers), sem casa padrao vanilla. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
+      "version": "1.11.0",
+      "tag": "aventuras-v1.11.0",
+      "description": "Aventuras e Desventuras dos Colegas 1.11.0 — Minecraft 1.21.1, NeoForge 21.1.268, 103 mods. Novidades: titulos com bonus por feito (um equipado por vez, no TAB, /titulos), contratos diarios da guilda (/contratos), morte com custo honesto (durabilidade por tier e perda de 40% dos drops vendaveis, resto do inventario volta ao renascer), eventos raros do mundo (lua de sangue, chuva de mana, nevoa, aurora, tempestade, caravana; poucos por semana, /evento), profissoes secundarias com buff de producao ate +30% (/profissao) e dungeon selada que acorda no maximo 3 vezes apos 35-60 dias de jogo e depois fecha pra sempre (/dungeon). Base 1.10.0: mundo novo nasce na vila medieval viva, classes/atributos, forja Overgeared com tetos por material, gemas, Jade, bandos hostis. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.10.0/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.10.0/Aventuras-e-Desventuras-mods-1.10.0.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.10.0/Aventuras-e-Desventuras-overrides-1.10.0.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.11.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.11.0/Aventuras-e-Desventuras-mods-1.11.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.11.0/Aventuras-e-Desventuras-overrides-1.11.0.zip"
     }
   ]
 }
