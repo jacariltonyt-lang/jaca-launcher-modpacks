@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T03:03:26Z",
+  "updated_at": "2026-12-12T03:39:15Z",
   "modpacks": [
     {
       "id": "github:v0.3.3",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.3/Reincarnacao-dos-colegas-overrides-0.3.3.zip"
     },
     {
-      "id": "github:aventuras-v1.1.0",
+      "id": "github:aventuras-v1.2.0",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.1.0",
-      "tag": "aventuras-v1.1.0",
-      "description": "Aventuras e Desventuras dos Colegas 1.1.0 — Minecraft 1.21.1, NeoForge 21.1.268, 87 mods. RPG com 9 classes e árvores de progressão, goblins, chefões lendários, mutantes, slimes coloridos e criaturas de folclore, dungeons e chefões, itens por tier (Comum a Mítico + Únicos de chefão), cidades povoadas e ranking de Poder no TAB e na guilda de aventureiros.",
+      "version": "1.2.0",
+      "tag": "aventuras-v1.2.0",
+      "description": "Aventuras e Desventuras dos Colegas 1.2.0 — Minecraft 1.21.1, NeoForge 21.1.268, 86 mods. RPG com 9 classes e árvores de progressão, goblins, chefões lendários, mutantes, slimes coloridos e criaturas de folclore, dungeons e chefões, itens por tier (Comum a Mítico + Únicos de chefão), vilas protegidas contra monstros (exceto raid), monstros mais fortes longe do spawn e dungeons por rank (E a S, estrutura selada do rank C pra cima; spawners e blocos do jogador quebráveis), nível da classe e ranking de Poder no TAB e na guilda de aventureiros. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.1.0/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.1.0/Aventuras-e-Desventuras-mods-1.1.0.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.1.0/Aventuras-e-Desventuras-overrides-1.1.0.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.2.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.2.0/Aventuras-e-Desventuras-mods-1.2.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.2.0/Aventuras-e-Desventuras-overrides-1.2.0.zip"
     }
   ]
 }
