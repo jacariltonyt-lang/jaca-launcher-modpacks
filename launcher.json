@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.0.0/JacaLauncher-Setup-3.0.0.exe",
-  "notes": "Jaca Launcher 3.0 — atualização automática por dentro do launcher (esta é a última instalação manual) e mensagens honestas ao jogar o modpack: primeira vez, atualização ou só conferindo."
+  "version": "3.1.0",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.1.0/JacaLauncher-Setup-3.1.0.exe",
+  "notes": "Jaca Launcher 3.1 — cada modpack com a sua pasta própria (mods e mundos separados, sem apagar nada ao trocar de modpack). Quem já jogava continua na mesma pasta, com os mundos no mesmo lugar."
 }
