@@ -1,5 +1,5 @@
 {
-  "version": "3.3.0",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.3.0/JacaLauncher-Setup-3.3.0.exe",
-  "notes": "Visual novo: 4 abas (Modpacks, Versões, Criar, Configuração), cards com imagem, nome local e RAM próprios, e progresso dentro do card aberto."
+  "version": "3.4.0",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.4.0/JacaLauncher-Setup-3.4.0.exe",
+  "notes": "Monte seu próprio pack: biblioteca de mods do Modrinth no launcher, com NeoForge, Forge ou Fabric, dependências automáticas e instalador mais leve."
 }
