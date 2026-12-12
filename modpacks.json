@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T04:39:39Z",
+  "updated_at": "2026-12-12T05:16:26Z",
   "modpacks": [
     {
       "id": "github:v0.3.3",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.3/Reincarnacao-dos-colegas-overrides-0.3.3.zip"
     },
     {
-      "id": "github:aventuras-v1.5.0",
+      "id": "github:aventuras-v1.6.0",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.5.0",
-      "tag": "aventuras-v1.5.0",
-      "description": "Aventuras e Desventuras dos Colegas 1.5.0 — Minecraft 1.21.1, NeoForge 21.1.268, 87 mods. RPG com 9 classes e árvores de progressão, distribuição livre de atributos (Força, Agilidade, Vitalidade, Inteligência e Sorte), monstros mais fortes longe do spawn, dungeons por rank (E a S), vilas protegidas, economia com moedas da guilda, lojas nas cidades, forja com marteladas (aqueça o metal, martele no ritmo na bigorna de forja e a qualidade vira o tier do equipamento, de Comum a Mítico; a guilda compra peça forjada), itens Únicos de chefão e ranking de Poder no TAB e na guilda. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
+      "version": "1.6.0",
+      "tag": "aventuras-v1.6.0",
+      "description": "Aventuras e Desventuras dos Colegas 1.6.0 — Minecraft 1.21.1, NeoForge 21.1.268, 91 mods. RPG com 9 classes e árvores de progressão, distribuição livre de atributos (Força, Agilidade, Vitalidade, Inteligência e Sorte), monstros mais fortes longe do spawn, dungeons por rank (E a S), vilas protegidas, economia com moedas da guilda, lojas nas cidades, forja com marteladas (aqueça o metal, martele no ritmo na bigorna de forja e a qualidade vira o tier do equipamento, de Comum a Mítico; a guilda compra peça forjada), duas dimensões novas (The Aether, reino celestial de ilhas flutuantes com dungeons e chefões, e a Otherside do Deeper and Darker, dimensão sombria além do Deep Dark; monstros de lá já nascem mais fortes e a guilda compra os drops), Nature's Compass para encontrar biomas, itens Únicos de chefão e ranking de Poder no TAB e na guilda. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.5.0/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.5.0/Aventuras-e-Desventuras-mods-1.5.0.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.5.0/Aventuras-e-Desventuras-overrides-1.5.0.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.6.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.6.0/Aventuras-e-Desventuras-mods-1.6.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.6.0/Aventuras-e-Desventuras-overrides-1.6.0.zip"
     }
   ]
 }
