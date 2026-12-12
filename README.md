@@ -5,10 +5,10 @@ sem precisar de login: cada modpack é uma **release** do GitHub.
 
 ## Baixar o Jaca Launcher (download oficial)
 
-- **Instalador (Windows):** [JacaLauncher-Setup-3.0.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.0.0/JacaLauncher-Setup-3.0.0.exe)
-- **Versão portátil (Windows, sem instalar):** [JacaLauncher-Portable-3.0.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.0.0/JacaLauncher-Portable-3.0.0.exe)
+- **Instalador (Windows):** [JacaLauncher-Setup-3.1.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.1.0/JacaLauncher-Setup-3.1.0.exe)
+- **Versão portátil (Windows, sem instalar):** [JacaLauncher-Portable-3.1.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.1.0/JacaLauncher-Portable-3.1.0.exe)
 
-Versão atual: **3.0**. A partir desta versão, o launcher se atualiza sozinho por dentro: quando sair uma versão nova, ele avisa, baixa e instala com um clique — esta é a última instalação manual. (A versão portátil continua atualizando na mão.)
+Versão atual: **3.1**. A partir da 3.0, o launcher se atualiza sozinho por dentro: quando sair uma versão nova, ele avisa, baixa e instala com um clique. Quem ainda está numa versão anterior à 3.0 precisa instalar esta uma última vez na mão. (A versão portátil continua atualizando na mão.)
 
 ## Como adicionar um modpack novo (dono)
 
