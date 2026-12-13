@@ -1,5 +1,5 @@
 {
-  "version": "3.4.1",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.4.1/JacaLauncher-Setup-3.4.1.exe",
-  "notes": "Correção do login Microsoft: agora abre no navegador padrão do sistema, sem aba branca, com confirmação ao concluir."
+  "version": "3.4.2",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.4.2/JacaLauncher-Setup-3.4.2.exe",
+  "notes": "Ícone de pasta nos cards: abre a pasta de mods daquele card, criando a pasta se ela ainda não existir."
 }
