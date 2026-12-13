@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T20:02:53Z",
+  "updated_at": "2026-12-13T23:16:18Z",
   "modpacks": [
     {
       "id": "github:v0.3.4",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.4/Reincarnacao-dos-colegas-overrides-0.3.4.zip"
     },
     {
-      "id": "github:aventuras-v1.12.3",
+      "id": "github:aventuras-v1.13.0",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.12.3",
-      "tag": "aventuras-v1.12.3",
-      "description": "Aventuras e Desventuras dos Colegas 1.12.3 - Minecraft 1.21.1, NeoForge 21.1.268, 104 mods. Ajuste de forja: teto de ferro e pares (aco, cobre, ouro, zanita) desceu de Epico para Raro; diamante e pares ate Lendario; Mitico so netherita e minerio endgame. Acerto perfeito (97%+) segue 60% pro teto / 40% um tier abaixo. Todo o resto igual a 1.12.2: Cidade do Spawn sem laje, sem tela do MCA, predios da guilda com Helena humanizada, sem lojas, projetos por arma. Creditos: Epic Structures: Villages; Towns and Towers (CC BY-NC-SA). Requer Jaca Launcher 3.1+; recomendado 6-8 GB de RAM.",
+      "version": "1.13.0",
+      "tag": "aventuras-v1.13.0",
+      "description": "Aventuras e Desventuras dos Colegas 1.13.0 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.3/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.3/Aventuras-e-Desventuras-mods-1.12.3.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.3/Aventuras-e-Desventuras-overrides-1.12.3.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.0/Aventuras-e-Desventuras-mods-1.13.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.0/Aventuras-e-Desventuras-overrides-1.13.0.zip"
     }
   ]
 }
