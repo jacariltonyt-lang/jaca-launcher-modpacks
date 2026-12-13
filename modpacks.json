@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T03:24:07Z",
+  "updated_at": "2026-12-13T16:01:00Z",
   "modpacks": [
     {
       "id": "github:v0.3.3",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.3/Reincarnacao-dos-colegas-overrides-0.3.3.zip"
     },
     {
-      "id": "github:aventuras-v1.12.0",
+      "id": "github:aventuras-v1.12.1",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.12.0",
-      "tag": "aventuras-v1.12.0",
-      "description": "Aventuras e Desventuras dos Colegas 1.12.0 — Minecraft 1.21.1, NeoForge 21.1.268, 104 mods. Novidades: cidades medievais de verdade — mundo novo nasce numa cidade Epic Structures: Villages (guilda na praca, lojas espalhadas pelos predios, waystone, guardas), cidades Epic e vilarejos Towns and Towers pelo mundo com lojistas de moedas e preco por porte (cidade grande mais barata, vilarejo mais caro), densidade ajustada pra cidade ser evento de viagem. Creditos: Epic Structures: Villages Standalone Edition; Towns and Towers (CC BY-NC-SA). Base 1.11.0: titulos, contratos, morte com custo, eventos raros, profissoes, dungeon que acorda; classes/atributos, forja Overgeared, gemas, Jade, bandos hostis. Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM. Mundo novo recomendado pra ver a cidade do spawn.",
+      "version": "1.12.1",
+      "tag": "aventuras-v1.12.1",
+      "description": "Aventuras e Desventuras dos Colegas 1.12.1 — Minecraft 1.21.1, NeoForge 21.1.268, 104 mods. Correcao: removida a praca com as quatro construcoes que nosso codigo montava no spawn (vila por codigo antiga); mundo novo nasce direto na cidade medieval Epic Structures: Villages, com guilda na praca da cidade e lojas espalhadas pelos predios. Se a cidade nao gerar, tenta de novo e, em ultimo caso, fallback minimo sem construcao nenhuma. Base 1.12.0: cidades Epic e vilarejos Towns and Towers pelo mundo com lojistas de moedas e preco por porte. Creditos: Epic Structures: Villages Standalone Edition; Towns and Towers (CC BY-NC-SA). Requer Jaca Launcher 3.1 ou mais novo; recomendado 6-8 GB de RAM. Mundo novo recomendado pra ver a cidade do spawn sem a praca antiga.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.0/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.0/Aventuras-e-Desventuras-mods-1.12.0.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.0/Aventuras-e-Desventuras-overrides-1.12.0.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.1/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.1/Aventuras-e-Desventuras-mods-1.12.1.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.12.1/Aventuras-e-Desventuras-overrides-1.12.1.zip"
     }
   ]
 }
