@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T02:31:58Z",
+  "updated_at": "2026-12-14T12:27:49Z",
   "modpacks": [
     {
-      "id": "github:v0.3.4",
+      "id": "github:v0.3.5",
       "name": "Reincarnação dos colegas",
-      "version": "0.3.4",
-      "tag": "v0.3.4",
-      "description": "Reincarnação dos colegas 0.3.4 — Minecraft 1.21.1, NeoForge 21.1.268, 185 mods.",
+      "version": "0.3.5",
+      "tag": "v0.3.5",
+      "description": "Reincarnação dos colegas 0.3.5 — Minecraft 1.21.1, NeoForge 21.1.268, 184 mods. Removido o FPS Reducer, que travava o jogo em 10 FPS quando a janela perdia o foco.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.4/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.4/Reincarnacao-dos-colegas-mods-0.3.4.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.4/Reincarnacao-dos-colegas-overrides-0.3.4.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/Reincarnacao-dos-colegas-mods-0.3.5.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/Reincarnacao-dos-colegas-overrides-0.3.5.zip"
     },
     {
       "id": "github:aventuras-v1.13.3",
