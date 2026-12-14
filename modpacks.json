@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T23:22:26Z",
+  "updated_at": "2026-12-14T00:14:36Z",
   "modpacks": [
     {
       "id": "github:v0.3.4",
@@ -18,20 +18,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.4/Reincarnacao-dos-colegas-overrides-0.3.4.zip"
     },
     {
-      "id": "github:aventuras-v1.13.1",
+      "id": "github:aventuras-v1.13.2",
       "instance_id": "aventuras-e-desventuras-dos-colegas",
       "name": "Aventuras e Desventuras dos Colegas",
-      "version": "1.13.1",
-      "tag": "aventuras-v1.13.1",
-      "description": "Aventuras e Desventuras dos Colegas 1.13.1 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks.",
+      "version": "1.13.2",
+      "tag": "aventuras-v1.13.2",
+      "description": "Aventuras e Desventuras dos Colegas 1.13.2 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.2: projetos de armas aparecem no JEI pelo nome exato, trofeus com textura propria, tela de atributos nitida fiel a previa (Jaca Atributos 0.1.3).",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.1/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.1/Aventuras-e-Desventuras-mods-1.13.1.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.1/Aventuras-e-Desventuras-overrides-1.13.1.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.2/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.2/Aventuras-e-Desventuras-mods-1.13.2.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.2/Aventuras-e-Desventuras-overrides-1.13.2.zip"
     }
   ]
 }
