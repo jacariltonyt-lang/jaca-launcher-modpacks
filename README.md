@@ -5,10 +5,10 @@ sem precisar de login: cada modpack é uma **release** do GitHub.
 
 ## Baixar o Jaca Launcher (download oficial)
 
-- **Instalador (Windows):** [JacaLauncher-Setup-4.0.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v4.0.0/JacaLauncher-Setup-4.0.0.exe)
-- **Versão portátil (Windows, sem instalar):** [JacaLauncher-Portable-4.0.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v4.0.0/JacaLauncher-Portable-4.0.0.exe)
+- **Instalador (Windows):** [JacaLauncher-Setup-4.1.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v4.1.0/JacaLauncher-Setup-4.1.0.exe)
+- **Versão portátil (Windows, sem instalar):** [JacaLauncher-Portable-4.1.0.exe](https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v4.1.0/JacaLauncher-Portable-4.1.0.exe)
 
-Versão atual: **4.0.0** — mods locais (adicionar os seus e remover os do pack só no seu launcher), clonar modpack para uma cópia independente, aviso de RAM inteligente, minimizar automático em PC fraco e tela de erro amigável. Com Java automático e atualização por dentro do próprio launcher a partir da 3.0. (A versão portátil continua atualizando na mão.)
+Versão atual: **4.1.0** — reparo automático de instalação NeoForge incompleta (sem os jars do cliente, o jogo fechava com erro LoadingOverlay; agora o launcher reinstala sozinho ao abrir). Com mods locais, clonar modpack, aviso de RAM inteligente, minimizar automático em PC fraco e tela de erro amigável. Com Java automático e atualização por dentro do próprio launcher a partir da 3.0. (A versão portátil continua atualizando na mão.)
 
 ## Como adicionar um modpack novo (dono)
 
