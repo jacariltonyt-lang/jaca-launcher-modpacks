@@ -37,17 +37,44 @@
       "id": "github:modpack-teste-v0.2.0",
       "instance_id": "modpack-teste",
       "name": "Modpack Teste",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "tag": "modpack-teste-v0.2.0",
-      "description": "Modpack Teste 0.2.0 — Minecraft 1.21.1, NeoForge 21.1.268, 4 mods. Pack de testes separado do Aventuras: Jaca Atributos 0.2.0 (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin, e as 6 passivas do Guerreiro destravando nos niveis 5/15/25/35/50/65 — use /atributos classe guerreiro), JEI, Jade e Mouse Tweaks.",
+      "description": "Modpack Teste 0.3.0 — Minecraft 1.21.1, NeoForge 21.1.268, 5 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.3.0 (nivel de classe ate 250, 3 pontos/nivel, passivas do Guerreiro por investimento teto 55, Investida na tecla R com mana e animacao escudo-na-frente de 1s), Player Animation Library, JEI, Jade e Mouse Tweaks.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.2.0/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.2.0/Modpack-Teste-mods-0.2.0.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.2.0/Modpack-Teste-overrides-0.2.0.zip"
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.3.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.3.0/Modpack-Teste-mods-0.3.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.3.0/Modpack-Teste-overrides-0.3.0.zip",
+      "mods": [
+        {
+          "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
+          "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+          "size": 738061
+        },
+        {
+          "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+          "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+          "size": 73938
+        },
+        {
+          "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+          "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+          "size": 1156673
+        },
+        {
+          "filename": "jaca-atributos-0.3.0.jar",
+          "sha1": "17f8a7fd08e280a1fd81e89ee8bf1e30b028175f",
+          "size": 71492
+        },
+        {
+          "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+          "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+          "size": 7104181
+        }
+      ]
     }
   ]
 }
