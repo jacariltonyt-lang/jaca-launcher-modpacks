@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.2.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Detalhamento visual completo das 40 habilidades: runas estilo anime com logica de mira (circulo na frente pra projetil/nos outros, runas debaixo dos pes em si mesmo, circulo no chao da area), sem parede translucida em nenhuma suprema/area, HUD na cor da classe, Guerreiro fisico com rachaduras e chama, Cavaleiro com escudos classicos (Batida arremessada, Muralha de escudos conectados, Fortaleza transparente com runas, Provocar marca inimigos em vermelho), Missil maior com rastro, meteoros de fogo desenhados, Chuva de Flechas com circulo em cima, fumaca 2,5x, Escudo de Fe maior com cruzes, Ressurreicao com brilho, Barbaro so sangue sem laranja.",
-   "id": "github:modpack-teste-v2.1.0",
+   "description": "Modpack Teste 2.2.1 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Ajustes finos da inspecao da 2.2.0: Provocar sem caixa vermelha, so a exclamacao grande em cima dos inimigos atraidos; Muralha com domo de escudos menores conectados fechando a cupula; Fortaleza Viva refeita so do dorso pra cima (armadura prateada detalhada com filetes dourados, capa vermelha longa, elmo fechado com crista, tabardo aberto, jogador visivel no meio, escala proporcional); Adagas Giratorias em formato de adaga de assassino (lamina fina, curva e pontuda, roxa); Danca das Sombras com o jogador na mesma aparencia das sombras; Arremesso de Machado com machado bem maior, girando e com rastro de sangue. Clerigo e Necromante intocados (11/10).",
+   "id": "github:modpack-teste-v2.2.1",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.1.0/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.1/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.2.0.jar",
-     "sha1": "55bba61ea850994118c770f386eddc059bca5006",
-     "size": 694596
+     "filename": "jaca-atributos-2.2.1.jar",
+     "sha1": "bc441ee185f097ad1ba46aeb12a0469e6495f4c5",
+     "size": 697348
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,11 +73,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.0/Modpack-Teste-mods-2.2.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.1/Modpack-Teste-mods-2.2.1.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.0/Modpack-Teste-overrides-2.2.0.zip",
-   "tag": "modpack-teste-v2.1.0",
-   "version": "2.2.0"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.1/Modpack-Teste-overrides-2.2.1.zip",
+   "tag": "modpack-teste-v2.2.1",
+   "version": "2.2.1"
   }
  ],
  "updated_at": "2026-12-14T16:09:19.243885-03:00",
