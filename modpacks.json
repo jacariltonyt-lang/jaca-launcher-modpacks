@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T01:57:14Z",
+  "updated_at": "2026-12-14T01:59:33Z",
   "modpacks": [
     {
       "id": "github:v0.3.4",
@@ -34,20 +34,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
     },
     {
-      "id": "github:modpack-teste-v0.4.0",
+      "id": "github:modpack-teste-v0.5.0",
       "instance_id": "modpack-teste",
       "name": "Modpack Teste",
-      "version": "0.4.0",
-      "tag": "modpack-teste-v0.4.0",
-      "description": "Modpack Teste 0.4.0 — Minecraft 1.21.1, NeoForge 21.1.268, 5 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.4.0 (nivel de classe ate 250, passivas do Guerreiro por investimento teto 55, Investida na tecla R e Golpe Giratorio na tecla G — giro de 0,5s atingindo todos ao redor, aprender por 40 pontos), Player Animation Library, JEI, Jade e Mouse Tweaks.",
+      "version": "0.5.0",
+      "tag": "modpack-teste-v0.5.0",
+      "description": "Modpack Teste 0.5.0 — Minecraft 1.21.1, NeoForge 21.1.268, 5 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.5.0 (nivel de classe ate 250, passivas teto 55, Investida R, Golpe Giratorio G, Grito de Guerra H — +dano pra voce e colegas em 8 blocos com onda de choque vermelha), Player Animation Library, JEI, Jade e Mouse Tweaks.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.4.0/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.4.0/Modpack-Teste-mods-0.4.0.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.4.0/Modpack-Teste-overrides-0.4.0.zip",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.5.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.5.0/Modpack-Teste-mods-0.5.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.5.0/Modpack-Teste-overrides-0.5.0.zip",
       "mods": [
         {
           "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
