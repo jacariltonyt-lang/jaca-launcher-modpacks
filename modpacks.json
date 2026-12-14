@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T16:22:05Z",
+ "updated_at": "2026-12-14T16:24:16Z",
  "modpacks": [
   {
    "id": "github:v0.3.5",
@@ -34,20 +34,20 @@
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
   },
   {
-   "id": "github:modpack-teste-v1.7.0",
+   "id": "github:modpack-teste-v1.7.1",
    "instance_id": "modpack-teste",
    "name": "Modpack Teste",
-   "version": "1.7.0",
-   "tag": "modpack-teste-v1.7.0",
-   "description": "Modpack Teste 1.7.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Icones das 40 habilidades e emblemas das 8 classes exatamente como aprovados pelo usuario (recortados das folhas aprovadas, sem redesenhar, textura 64x64); barras do HUD (vida/fome/mana-furia) com gradiente, brilho de vidro, segmentacao e borda dupla; boneco 3D do HUD sem mudanca. 8 classes finais, tela de escolha, /atributos admin limpar.",
+   "version": "1.7.1",
+   "tag": "modpack-teste-v1.7.1",
+   "description": "Modpack Teste 1.7.1 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Barras do HUD (vida/fome/mana-furia) LISAS, sem tracinhos verticais/segmentacao, mantendo gradiente, brilho de vidro e borda dupla; identidade preto/verde por cima do bloco do boneco (moldura com faixa verde no topo), boneco/tamanho/posicao sem mudanca. Icones e emblemas exatamente como aprovados. 8 classes finais, tela de escolha, /atributos admin limpar.",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.0/manifest.json",
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.0/Modpack-Teste-mods-1.7.0.zip",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.0/Modpack-Teste-overrides-1.7.0.zip",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.1/manifest.json",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.1/Modpack-Teste-mods-1.7.1.zip",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.1/Modpack-Teste-overrides-1.7.1.zip",
    "mods": [
     {
      "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
@@ -65,9 +65,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-1.7.0.jar",
-     "sha1": "483ae02517d840ac6ab2b82db1a638f8a68c722f",
-     "size": 666845
+     "filename": "jaca-atributos-1.7.1.jar",
+     "sha1": "6089306dd084ce534d708f8f957f5a943f4d76eb",
+     "size": 666850
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
