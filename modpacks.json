@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T12:27:49Z",
+  "updated_at": "2026-12-14T14:01:40Z",
   "modpacks": [
     {
       "id": "github:v0.3.5",
@@ -34,20 +34,20 @@
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
     },
     {
-      "id": "github:modpack-teste-v0.6.1",
+      "id": "github:modpack-teste-v0.7.0",
       "instance_id": "modpack-teste",
       "name": "Modpack Teste",
-      "version": "0.6.1",
-      "tag": "modpack-teste-v0.6.1",
-      "description": "Modpack Teste 0.6.1 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Correcao: incluido o Mezz Config 0.7.3, dependencia obrigatoria do JEI que faltava e impedia o jogo de abrir. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.6.0 (nivel de classe ate 250, passivas teto 55, teclas X/C/Z/V/B: Investida com aura vermelha, Golpe Giratorio, Grito de Guerra, Quebra-Guarda e suprema Ultima Linha), Player Animation Library, JEI, Mezz Config, Jade e Mouse Tweaks.",
+      "version": "0.7.0",
+      "tag": "modpack-teste-v0.7.0",
+      "description": "Modpack Teste 0.7.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.7.0 com Guerreiro completo (vermelho sangue) e MAGO completo (azul arcano): 6 passivas teto 55, ativas X Missil Arcano, C Nova de Gelo, Z Chuva de Fogo, V Teleporte Curto e suprema R Chuva de Meteoros (10-20s); suprema do Guerreiro tambem no R. Mana base por classe: Mago 100, Guerreiro 50. Nivel de classe ate 250, progressao separada por classe. Player Animation Library, JEI, Mezz Config, Jade e Mouse Tweaks.",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
         "version": "21.1.268"
       },
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.6.1/manifest.json",
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.6.1/Modpack-Teste-mods-0.6.1.zip",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.6.1/Modpack-Teste-overrides-0.6.1.zip",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.7.0/manifest.json",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.7.0/Modpack-Teste-mods-0.7.0.zip",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.7.0/Modpack-Teste-overrides-0.7.0.zip",
       "mods": [
         {
           "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
@@ -65,9 +65,9 @@
           "size": 1156673
         },
         {
-          "filename": "jaca-atributos-0.6.0.jar",
-          "sha1": "3ea82ceabd909e03e6a92a6f860f1b596d1db450",
-          "size": 96833
+          "filename": "jaca-atributos-0.7.0.jar",
+          "sha1": "59b6b60fa50b8eec6d382970f83dbd50097c5397",
+          "size": 123904
         },
         {
           "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
