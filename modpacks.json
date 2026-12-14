@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T16:24:16Z",
+ "updated_at": "2026-12-14T16:30:35Z",
  "modpacks": [
   {
    "id": "github:v0.3.5",
@@ -34,51 +34,27 @@
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
   },
   {
-   "id": "github:modpack-teste-v1.7.1",
+   "id": "github:modpack-teste-v1.8.0",
    "instance_id": "modpack-teste",
    "name": "Modpack Teste",
-   "version": "1.7.1",
-   "tag": "modpack-teste-v1.7.1",
-   "description": "Modpack Teste 1.7.1 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Barras do HUD (vida/fome/mana-furia) LISAS, sem tracinhos verticais/segmentacao, mantendo gradiente, brilho de vidro e borda dupla; identidade preto/verde por cima do bloco do boneco (moldura com faixa verde no topo), boneco/tamanho/posicao sem mudanca. Icones e emblemas exatamente como aprovados. 8 classes finais, tela de escolha, /atributos admin limpar.",
+   "version": "1.8.0",
+   "tag": "modpack-teste-v1.8.0",
+   "description": "Modpack Teste 1.8.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. EDITOR DE HUD na tecla H: o layout aprovado e o padrao (boneco+barras no canto superior esquerdo, habilidades no canto inferior esquerdo); arrastar cada bloco com o mouse, rodinha sobre o bloco ajusta a escala dele, botao 'Voltar ao padrao', posicao salva no cliente (config/jaca_atributos-hud.properties). Icones/emblemas/barras lisas/identidade exatamente como aprovados. 8 classes finais, tela de escolha, /atributos admin limpar.",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.1/manifest.json",
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.1/Modpack-Teste-mods-1.7.1.zip",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.7.1/Modpack-Teste-overrides-1.7.1.zip",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.8.0/manifest.json",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.8.0/Modpack-Teste-mods-1.8.0.zip",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.8.0/Modpack-Teste-overrides-1.8.0.zip",
    "mods": [
-    {
-     "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
-     "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
-     "size": 738061
-    },
-    {
-     "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-     "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
-     "size": 73938
-    },
-    {
-     "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-     "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
-     "size": 1156673
-    },
-    {
-     "filename": "jaca-atributos-1.7.1.jar",
-     "sha1": "6089306dd084ce534d708f8f957f5a943f4d76eb",
-     "size": 666850
-    },
-    {
-     "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
-     "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
-     "size": 7104181
-    },
-    {
-     "filename": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
-     "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
-     "size": 347845
-    }
+    "Jade-1.21.1-NeoForge-15.11.0.jar",
+    "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+    "jaca-atributos-1.8.0.jar",
+    "jei-1.21.1-neoforge-19.76.1.484.jar",
+    "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
    ]
   }
  ]
