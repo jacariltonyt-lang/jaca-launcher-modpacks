@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T14:19:24Z",
+ "updated_at": "2026-12-14T14:27:39Z",
  "modpacks": [
   {
    "id": "github:v0.3.5",
@@ -34,20 +34,20 @@
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
   },
   {
-   "id": "github:modpack-teste-v0.8.0",
+   "id": "github:modpack-teste-v0.9.0",
    "instance_id": "modpack-teste",
    "name": "Modpack Teste",
-   "version": "0.8.0",
-   "tag": "modpack-teste-v0.8.0",
-   "description": "Modpack Teste 0.8.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.8.0 com Guerreiro (vermelho sangue), Mago (azul arcano) e CAVALEIRO PESADO completo (cinza aco, tanque que substitui o Paladino): 6 passivas teto 55, X Provocar, C Peso da Armadura (dano extra = 20% da defesa total ate 40% no nivel 25, 8s, recarga 25s), Z Batida de Escudo, V Muralha (barreira absorve dano e bloqueia QUALQUER projetil, inclusive magia), suprema R Fortaleza Viva (10-20s, quase nao toma dano, atrai e devolve dano). Mana base: Guerreiro 50, Cavaleiro 75, Mago 100. Nivel de classe ate 250, progressao separada por classe. Player Animation Library, JEI, Mezz Config, Jade e Mouse Tweaks.",
+   "version": "0.9.0",
+   "tag": "modpack-teste-v0.9.0",
+   "description": "Modpack Teste 0.9.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 0.9.0 com Guerreiro (vermelho sangue), Mago (azul arcano), Cavaleiro Pesado (cinza aco) e ARQUEIRO completo (verde floresta): 6 passivas teto 55, X Tiro Perfurante, C Chuva de Flechas (consome 8 flechas), Z Flecha Explosiva, V Salto pra Tras atirando nos inimigos proximos, suprema R Olho do Falcao (10-20s, flechas perseguem e critam, inimigos brilham pela parede). Habilidade de flecha exige e consome flechas do inventario; flecha com pocao aplica o efeito. Mana base 35, custos 5/10/12/8/30: o menor de todas as classes. Nivel de classe ate 250, progressao separada por classe. Player Animation Library, JEI, Mezz Config, Jade e Mouse Tweaks.",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.8.0/manifest.json",
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.8.0/Modpack-Teste-mods-0.8.0.zip",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.8.0/Modpack-Teste-overrides-0.8.0.zip",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.9.0/manifest.json",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.9.0/Modpack-Teste-mods-0.9.0.zip",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v0.9.0/Modpack-Teste-overrides-0.9.0.zip",
    "mods": [
     {
      "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
