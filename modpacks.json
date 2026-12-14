@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.2.1 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Ajustes finos da inspecao da 2.2.0: Provocar sem caixa vermelha, so a exclamacao grande em cima dos inimigos atraidos; Muralha com domo de escudos menores conectados fechando a cupula; Fortaleza Viva refeita so do dorso pra cima (armadura prateada detalhada com filetes dourados, capa vermelha longa, elmo fechado com crista, tabardo aberto, jogador visivel no meio, escala proporcional); Adagas Giratorias em formato de adaga de assassino (lamina fina, curva e pontuda, roxa); Danca das Sombras com o jogador na mesma aparencia das sombras; Arremesso de Machado com machado bem maior, girando e com rastro de sangue. Clerigo e Necromante intocados (11/10).",
-   "id": "github:modpack-teste-v2.2.1",
+   "description": "Modpack Teste 2.3.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Ajustes finos da inspecao da 2.2.0: Provocar sem caixa vermelha, so a exclamacao grande em cima dos inimigos atraidos; Muralha com domo de escudos menores conectados fechando a cupula; Fortaleza Viva refeita so do dorso pra cima (armadura prateada detalhada com filetes dourados, capa vermelha longa, elmo fechado com crista, tabardo aberto, jogador visivel no meio, escala proporcional); Adagas Giratorias em formato de adaga de assassino (lamina fina, curva e pontuda, roxa); Danca das Sombras com o jogador na mesma aparencia das sombras; Arremesso de Machado com machado bem maior, girando e com rastro de sangue. Clerigo e Necromante intocados (11/10).",
+   "id": "github:modpack-teste-v2.3.0",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.1/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.0/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -73,11 +73,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.1/Modpack-Teste-mods-2.2.1.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.0/Modpack-Teste-mods-2.3.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.2.1/Modpack-Teste-overrides-2.2.1.zip",
-   "tag": "modpack-teste-v2.2.1",
-   "version": "2.2.1"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.0/Modpack-Teste-overrides-2.3.0.zip",
+   "tag": "modpack-teste-v2.3.0",
+   "version": "2.3.0"
   }
  ],
  "updated_at": "2026-12-14T16:09:19.243885-03:00",
