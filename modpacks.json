@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.1 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Slime de Pantano fidelizado a previa aprovada: corpo de gel meio translucido com nucleo interno, bolhas azul-claras presas no gel, folhas marrom-oliva grudadas e brotos no topo, olhos com brilho; pula de verdade atras do alvo com animacao de gelatina (estica no ar, achata ao pousar, respira parado). Ajustes: Danca das Sombras cobre todo o personagem; exclamacao do Provocar 50% menor. Clerigo e Necromante intocados (11/10).",
-   "id": "github:modpack-teste-v2.3.1",
+   "description": "Modpack Teste 2.3.2 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Rato Gigante fidelizado a previa aprovada (mob por mob, depois do Slime 11/10): cinza pixelado, olhos vermelhos grandes com sobrancelha brava, dentes brancos enormes, orelhas grandes com interior rosa, nariz rosa, bigodes, patas rosas e rabo longo em segmentos. Animacoes: corre com pernas rapidas em diagonal e corpo balancando, rabo ondulando, fareja parado e morde avancando a cabeca com a mandibula abrindo. Clerigo, Necromante e Slime intocados.",
+   "id": "github:modpack-teste-v2.3.2",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.1/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.2/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -73,11 +73,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.1/Modpack-Teste-mods-2.3.1.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.2/Modpack-Teste-mods-2.3.2.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.1/Modpack-Teste-overrides-2.3.1.zip",
-   "tag": "modpack-teste-v2.3.1",
-   "version": "2.3.1"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.2/Modpack-Teste-overrides-2.3.2.zip",
+   "tag": "modpack-teste-v2.3.2",
+   "version": "2.3.2"
   }
  ],
  "updated_at": "2026-12-14T16:09:19.243885-03:00",
