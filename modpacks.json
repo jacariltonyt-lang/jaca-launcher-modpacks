@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T16:30:35Z",
+ "updated_at": "2026-12-14T13:35:52.837492-03:00",
  "modpacks": [
   {
    "id": "github:v0.3.5",
@@ -34,25 +34,25 @@
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
   },
   {
-   "id": "github:modpack-teste-v1.8.0",
+   "id": "github:modpack-teste-v2.0.0",
    "instance_id": "modpack-teste",
    "name": "Modpack Teste",
-   "version": "1.8.0",
-   "tag": "modpack-teste-v1.8.0",
-   "description": "Modpack Teste 1.8.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. EDITOR DE HUD na tecla H: o layout aprovado e o padrao (boneco+barras no canto superior esquerdo, habilidades no canto inferior esquerdo); arrastar cada bloco com o mouse, rodinha sobre o bloco ajusta a escala dele, botao 'Voltar ao padrao', posicao salva no cliente (config/jaca_atributos-hud.properties). Icones/emblemas/barras lisas/identidade exatamente como aprovados. 8 classes finais, tela de escolha, /atributos admin limpar.",
+   "version": "2.0.0",
+   "tag": "modpack-teste-v2.0.0",
+   "description": "Modpack Teste 2.0.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. ATUALIZACAO GRANDE 2.0: habilidades com corpo 3D de verdade nas 8 classes (arcos de golpe, aneis no chao, cupulas, feixes, pilares, aura no corpo, missil/meteoro como esfera com rastro, machado voando como item girando, sombras como bonecos), particula so como tempero. Funcionamento intacto (dano/recarga/mana iguais). Icones/emblemas aprovados e HUD padrao intactos, editor de HUD na tecla H, tela de escolha, /atributos admin limpar.",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.8.0/manifest.json",
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.8.0/Modpack-Teste-mods-1.8.0.zip",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.8.0/Modpack-Teste-overrides-1.8.0.zip",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.0.0/manifest.json",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.0.0/Modpack-Teste-mods-2.0.0.zip",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.0.0/Modpack-Teste-overrides-2.0.0.zip",
    "mods": [
     "Jade-1.21.1-NeoForge-15.11.0.jar",
     "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
     "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-    "jaca-atributos-1.8.0.jar",
+    "jaca-atributos-2.0.0.jar",
     "jei-1.21.1-neoforge-19.76.1.484.jar",
     "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
    ]
