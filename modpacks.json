@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T14:43:52Z",
+ "updated_at": "2026-12-14T14:52:52Z",
  "modpacks": [
   {
    "id": "github:v0.3.5",
@@ -34,20 +34,20 @@
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip"
   },
   {
-   "id": "github:modpack-teste-v1.4.0",
+   "id": "github:modpack-teste-v1.5.0",
    "instance_id": "modpack-teste",
    "name": "Modpack Teste",
-   "version": "1.4.0",
-   "tag": "modpack-teste-v1.4.0",
-   "description": "Modpack Teste 1.4.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 1.4.0 com as 8 classes finais (Guerreiro, Cavaleiro Pesado, Mago, Arqueiro, Ladino, Clerigo, Necromante, Barbaro; Druida e Paladino fora) e TELA DE ESCOLHA DE CLASSE ao entrar sem classe, sem precisar de guilda: grade com as 8 classes na cor de cada uma, painel com alma, passivas, ativas, suprema, vantagens e desvantagens honestas, botao confirmar. Servidor valida a escolha; config tela_escolha_classe desliga. Nivel de classe ate 250, progressao separada por classe, teclas X/C/Z/V e suprema no R. Player Animation Library, JEI, Mezz Config, Jade e Mouse Tweaks.",
+   "version": "1.5.0",
+   "tag": "modpack-teste-v1.5.0",
+   "description": "Modpack Teste 1.5.0 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Pack de testes separado do Aventuras: Jaca Atributos/Classes 1.5.0 com as 8 classes finais e TELA DE ESCOLHA DE CLASSE ao entrar sem classe. NOVO HUD de habilidades no tamanho da referencia: canto superior esquerdo com o BONECO 3D do jogador (se mexe espelhando o movimento) e so tres barras — VIDA, FOME e MANA (furia pro Barbaro); canto INFERIOR esquerdo com os quadradinhos das habilidades X/C/Z/V/R (icone proprio, nome, tecla no cantinho, recarga escurecendo com o tempo), escala menor e discreta. Config [hud] hud_habilidades/hud_escala. NOVO comando /atributos admin limpar <jogador> (alias reset): apaga classe/progressao e reabre a tela de escolha. Nivel de classe ate 250, progressao separada por classe. Player Animation Library, JEI, Mezz Config, Jade e Mouse Tweaks.",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.4.0/manifest.json",
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.4.0/Modpack-Teste-mods-1.4.0.zip",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.4.0/Modpack-Teste-overrides-1.4.0.zip",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.5.0/manifest.json",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.5.0/Modpack-Teste-mods-1.5.0.zip",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v1.5.0/Modpack-Teste-overrides-1.5.0.zip",
    "mods": [
     {
      "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
