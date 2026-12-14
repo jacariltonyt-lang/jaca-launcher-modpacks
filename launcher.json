@@ -1,5 +1,5 @@
 {
-  "version": "3.5.0",
-  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v3.5.0/JacaLauncher-Setup-3.5.0.exe",
-  "notes": "Menos competição com o jogo: enquanto o Minecraft está aberto, o launcher pausa a checagem de rede a cada minuto. O log de abertura registra o Java usado e a RAM alocada, com aviso se a RAM do card estiver alta demais para o PC."
+  "version": "4.0.0",
+  "download_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/launcher-v4.0.0/JacaLauncher-Setup-4.0.0.exe",
+  "notes": "Mods locais: adicione mods seus e remova mods do pack só no seu launcher, sem afetar o modpack publicado. Clonar modpack: cópia independente em Meus packs, com opção de copiar os mundos. Aviso de RAM inteligente no card, minimizar automático em PC fraco e tela de erro amigável com a causa em português."
 }
