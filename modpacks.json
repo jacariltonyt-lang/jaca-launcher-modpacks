@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.25 — Lobo Sombrio refeito: pernas segmentadas e costas lisas com juba em camadas",
-   "id": "github:modpack-teste-v2.3.25",
+   "description": "Modpack Teste 2.3.26 — Aranha Jovem: veneno ocasional, escorrendo menos",
+   "id": "github:modpack-teste-v2.3.26",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.25/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.26/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.25.jar",
-     "sha1": "f69573c00bfcdd2a773a544e3353541b064b7741",
-     "size": 1368585
+     "filename": "jaca-atributos-2.3.26.jar",
+     "sha1": "b017e68ef217bf8d6ea02f33d111f4cabdc64678",
+     "size": 1369143
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.25/Modpack-Teste-mods-2.3.25.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.26/Modpack-Teste-mods-2.3.26.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.25/Modpack-Teste-overrides-2.3.25.zip",
-   "tag": "modpack-teste-v2.3.25",
-   "version": "2.3.25"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.26/Modpack-Teste-overrides-2.3.26.zip",
+   "tag": "modpack-teste-v2.3.26",
+   "version": "2.3.26"
   }
  ],
- "updated_at": "2026-12-15T17:55:00.774916-03:00",
+ "updated_at": "2026-12-15T18:13:00.971089-03:00",
  "version": 1
 }
