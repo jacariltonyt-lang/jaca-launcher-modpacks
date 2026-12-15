@@ -33,9 +33,9 @@
     },
     {
       "description": "Modpack Teste 2.3.7 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Lobo Sombrio fidelizado a arte aprovada: grande e imponente (maior que o Rato Gigante), negro, olhos roxos brilhantes, focinho marrom, presas, juba de espinhos com pontas roxas, fumaca roxa nas patas e subindo pelas costas; matilha cerca o jogador, uivo ao avistar chamando a matilha, mordida com mandibula. Rato Gigante reduzido de 2x pra 1,5x (vida/dano proporcionais). Morcego de Caverna dropa Asa de Morcego (item novo) em vez de penas. HUD: sem coracoes/pernis vanilla (HUD proprio mostra vida/fome/mana; hotbar e XP mantidos) e habilidade nao aprendida nao aparece no canto esquerdo. Clerigo, Necromante, Slime, Morcego e Goblin intocados.",
-      "id": "github:modpack-teste-v2.3.6",
+      "id": "github:modpack-teste-v2.3.7",
       "instance_id": "modpack-teste",
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.6/manifest.json",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.7/manifest.json",
       "minecraft_version": "1.21.1",
       "modloader": {
         "type": "neoforge",
@@ -76,7 +76,7 @@
       "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.7/Modpack-Teste-mods-2.3.7.zip",
       "name": "Modpack Teste",
       "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.7/Modpack-Teste-overrides-2.3.7.zip",
-      "tag": "modpack-teste-v2.3.6",
+      "tag": "modpack-teste-v2.3.7",
       "version": "2.3.7"
     }
   ],
