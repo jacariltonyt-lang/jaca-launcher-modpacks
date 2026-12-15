@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.26 — Aranha Jovem: veneno ocasional, escorrendo menos",
-   "id": "github:modpack-teste-v2.3.26",
+   "description": "Modpack Teste 2.3.27 — Sons próprios dos goblins, slimes e cogumelo",
+   "id": "github:modpack-teste-v2.3.27",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.26/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.27/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.26.jar",
-     "sha1": "b017e68ef217bf8d6ea02f33d111f4cabdc64678",
-     "size": 1369143
+     "filename": "jaca-atributos-2.3.27.jar",
+     "sha1": "c6b2b3a256c6b4d3d7b12f69d18cdd407efd7c00",
+     "size": 1567728
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.26/Modpack-Teste-mods-2.3.26.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.27/Modpack-Teste-mods-2.3.27.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.26/Modpack-Teste-overrides-2.3.26.zip",
-   "tag": "modpack-teste-v2.3.26",
-   "version": "2.3.26"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.27/Modpack-Teste-overrides-2.3.27.zip",
+   "tag": "modpack-teste-v2.3.27",
+   "version": "2.3.27"
   }
  ],
- "updated_at": "2026-12-15T18:13:00.971089-03:00",
+ "updated_at": "2026-12-15T18:22:49.365389-03:00",
  "version": 1
 }
