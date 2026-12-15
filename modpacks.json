@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.30 — Rei Slime (era Slime Massivo): coroa, folhas do pantano, sem dano de queda e pulo squash/stretch",
-   "id": "github:modpack-teste-v2.3.30",
+   "description": "Modpack Teste 2.3.31 — Morcego Gigante: perna e corpo corrigidos (UV casado com o modelo, pernas segmentadas com joelho/panturrilha/pe com dedos, tronco em taper continuo, sem flicker)",
+   "id": "github:modpack-teste-v2.3.31",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.30/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.31/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.30.jar",
-     "sha1": "cdeb3a240be8e05390995fb4f19cb322b8fc718e",
-     "size": 1509510
+     "filename": "jaca-atributos-2.3.31.jar",
+     "sha1": "7c3f99d84222f573bff996124521e2b025b49e60",
+     "size": 1511047
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.30/Modpack-Teste-mods-2.3.30.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.31/Modpack-Teste-mods-2.3.31.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.30/Modpack-Teste-overrides-2.3.30.zip",
-   "tag": "modpack-teste-v2.3.30",
-   "version": "2.3.30"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.31/Modpack-Teste-overrides-2.3.31.zip",
+   "tag": "modpack-teste-v2.3.31",
+   "version": "2.3.31"
   }
  ],
- "updated_at": "2026-12-15T19:52:22.081118-03:00",
+ "updated_at": "2026-12-15T20:09:23.309543-03:00",
  "version": 1
 }
