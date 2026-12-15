@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.31 — Morcego Gigante: perna e corpo corrigidos (UV casado com o modelo, pernas segmentadas com joelho/panturrilha/pe com dedos, tronco em taper continuo, sem flicker)",
-   "id": "github:modpack-teste-v2.3.31",
+   "description": "Modpack Teste 2.3.32 — Necromante: Retorno às Sombras no lugar da Maldição, sem dano amigo nos subordinados e alma roxa visível sobre o corpo",
+   "id": "github:modpack-teste-v2.3.32",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.31/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.32/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.31.jar",
-     "sha1": "7c3f99d84222f573bff996124521e2b025b49e60",
-     "size": 1511047
+     "filename": "jaca-atributos-2.3.32.jar",
+     "sha1": "84ac57479d2822ebeddc8e771eddfdc6a558e5b5",
+     "size": 1509613
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.31/Modpack-Teste-mods-2.3.31.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.32/Modpack-Teste-mods-2.3.32.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.31/Modpack-Teste-overrides-2.3.31.zip",
-   "tag": "modpack-teste-v2.3.31",
-   "version": "2.3.31"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.32/Modpack-Teste-overrides-2.3.32.zip",
+   "tag": "modpack-teste-v2.3.32",
+   "version": "2.3.32"
   }
  ],
- "updated_at": "2026-12-15T20:09:23.309543-03:00",
+ "updated_at": "2026-12-15T20:46:43.781740-03:00",
  "version": 1
 }
