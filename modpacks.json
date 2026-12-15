@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.28 — Ovos de spawn no formato vanilla",
-   "id": "github:modpack-teste-v2.3.28",
+   "description": "Modpack Teste 2.3.29 — Morcego Gigante humanoide imponente (nova arte aprovada), presas refeitas",
+   "id": "github:modpack-teste-v2.3.29",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.28/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.29/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.28.jar",
-     "sha1": "538a9e782f6add60eac63b941fc6673e7de732ce",
-     "size": 1521333
+     "filename": "jaca-atributos-2.3.29.jar",
+     "sha1": "194de7440a479bb86e3ee53b70e505314f011305",
+     "size": 1521941
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.28/Modpack-Teste-mods-2.3.28.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.29/Modpack-Teste-mods-2.3.29.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.28/Modpack-Teste-overrides-2.3.28.zip",
-   "tag": "modpack-teste-v2.3.28",
-   "version": "2.3.28"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.29/Modpack-Teste-overrides-2.3.29.zip",
+   "tag": "modpack-teste-v2.3.29",
+   "version": "2.3.29"
   }
  ],
- "updated_at": "2026-12-15T18:31:12.321566-03:00",
+ "updated_at": "2026-12-15T19:25:28.776856-03:00",
  "version": 1
 }
