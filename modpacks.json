@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.18 — Slime Massivo (elite): cupula gigante de gel verde translucido com nucleo brilhando, tremor ao pousar e divisao em Slimes de Pantano",
-   "id": "github:modpack-teste-v2.3.18",
+   "description": "Modpack Teste 2.3.19 — Lobo Alfa (elite): gigante negro de juba espessa e olhos roxos, uivo que chama a matilha de Lobos Sombrios, cerco e salto de ataque; spawn raro em floresta/taiga a noite",
+   "id": "github:modpack-teste-v2.3.19",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.18/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.19/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.18.jar",
-     "sha1": "d2f424f036ae8654e16d4c63039f5158ab6b4816",
-     "size": 1262460
+     "filename": "jaca-atributos-2.3.19.jar",
+     "sha1": "b6bd5928710506d4e301a497a6729dc8b6796ea8",
+     "size": 1297845
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.18/Modpack-Teste-mods-2.3.18.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.19/Modpack-Teste-mods-2.3.19.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.18/Modpack-Teste-overrides-2.3.18.zip",
-   "tag": "modpack-teste-v2.3.18",
-   "version": "2.3.18"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.19/Modpack-Teste-overrides-2.3.19.zip",
+   "tag": "modpack-teste-v2.3.19",
+   "version": "2.3.19"
   }
  ],
- "updated_at": "2026-12-15T13:37:09.812051-03:00",
+ "updated_at": "2026-12-15T13:57:36.688651-03:00",
  "version": 1
 }
