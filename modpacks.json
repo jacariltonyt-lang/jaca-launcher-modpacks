@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.9 — Aranha Jovem fiel a arte: roxa, olhos ciano brilhantes, presas com veneno verde escorrendo, 8 pernas segmentadas com marcha tetrapode, salto de ataque e fuga com pouca vida. Mobs aprovados intactos.",
-   "id": "github:modpack-teste-v2.3.9",
+   "description": "Modpack Teste 2.3.10 — Cogumelo Andante fiel a arte: chapeu vermelho enorme de bolinhas brancas, olhos pretos enormes, perninhas de raiz, andar balancando, piscar e pulso de esporos de lentidao. Os 8 mobs de tier baixo fidelizados.",
+   "id": "github:modpack-teste-v2.3.10",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.9/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.10/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.9.jar",
-     "sha1": "76b9c544b097be2ea361043d047f9a713a8419ea",
-     "size": 843310
+     "filename": "jaca-atributos-2.3.10.jar",
+     "sha1": "ab3dbac26be8232b794059e70e99e4c6003c7b12",
+     "size": 851631
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.9/Modpack-Teste-mods-2.3.9.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.10/Modpack-Teste-mods-2.3.10.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.9/Modpack-Teste-overrides-2.3.9.zip",
-   "tag": "modpack-teste-v2.3.9",
-   "version": "2.3.9"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.10/Modpack-Teste-overrides-2.3.10.zip",
+   "tag": "modpack-teste-v2.3.10",
+   "version": "2.3.10"
   }
  ],
- "updated_at": "2026-12-15T01:09:50.180666-03:00",
+ "updated_at": "2026-12-15T01:10:08.034427-03:00",
  "version": 1
 }
