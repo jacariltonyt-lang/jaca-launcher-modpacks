@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.16 — Goblin Xamã: máscara tribal, cajado de cristal, magia verde e cura dos aliados",
-   "id": "github:modpack-teste-v2.3.16",
+   "description": "Modpack Teste 2.3.17 — Morcego Gigante (elite): roxo escuro, asas enormes, olhos ciano, voo com mergulho, grito que atordoa (lentidao + cegueira), pendura pra descansar, ovo de invocacao",
+   "id": "github:modpack-teste-v2.3.17",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.16/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.17/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.16.jar",
-     "sha1": "9ce353a2fff941f5ec07dd69191f8950a3718458",
-     "size": 1164732
+     "filename": "jaca-atributos-2.3.17.jar",
+     "sha1": "95b45c0a5777fa6a7e46c34db4813b4e2911dcfc",
+     "size": 1211084
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.16/Modpack-Teste-mods-2.3.16.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.17/Modpack-Teste-mods-2.3.17.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.16/Modpack-Teste-overrides-2.3.16.zip",
-   "tag": "modpack-teste-v2.3.16",
-   "version": "2.3.16"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.17/Modpack-Teste-overrides-2.3.17.zip",
+   "tag": "modpack-teste-v2.3.17",
+   "version": "2.3.17"
   }
  ],
- "updated_at": "2026-12-15T12:55:04.135284-03:00",
+ "updated_at": "2026-12-15T13:13:10.090427-03:00",
  "version": 1
 }
