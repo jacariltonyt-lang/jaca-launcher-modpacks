@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.24 — flicker corrigido nos goblins/esqueleto e Esqueleto Saqueador vazado (so ossos, sem fundo preto)",
-   "id": "github:modpack-teste-v2.3.24",
+   "description": "Modpack Teste 2.3.25 — Lobo Sombrio refeito: pernas segmentadas e costas lisas com juba em camadas",
+   "id": "github:modpack-teste-v2.3.25",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.24/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.25/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.24.jar",
-     "sha1": "89cb0b9afb71c1c045297da8c343054f9469db5f",
-     "size": 1364494
+     "filename": "jaca-atributos-2.3.25.jar",
+     "sha1": "f69573c00bfcdd2a773a544e3353541b064b7741",
+     "size": 1368585
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.24/Modpack-Teste-mods-2.3.24.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.25/Modpack-Teste-mods-2.3.25.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.24/Modpack-Teste-overrides-2.3.24.zip",
-   "tag": "modpack-teste-v2.3.24",
-   "version": "2.3.24"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.25/Modpack-Teste-overrides-2.3.25.zip",
+   "tag": "modpack-teste-v2.3.25",
+   "version": "2.3.25"
   }
  ],
- "updated_at": "2026-12-15T17:41:27.224538-03:00",
+ "updated_at": "2026-12-15T17:55:00.774916-03:00",
  "version": 1
 }
