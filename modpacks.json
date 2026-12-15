@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.20 — nova regra de spawn: comuns de dia e de noite, elites só à noite",
-   "id": "github:modpack-teste-v2.3.20",
+   "description": "Modpack Teste 2.3.21 — blocos de osso e goblin + aba criativa do Jaca's RPG",
+   "id": "github:modpack-teste-v2.3.21",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.20/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.21/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.20.jar",
-     "sha1": "6863524a7bd20829d0059dc9fad1dafce5bdf6dc",
-     "size": 1298153
+     "filename": "jaca-atributos-2.3.21.jar",
+     "sha1": "7f338d6b292079b2ee68df3b6f2fb978bfdc7f75",
+     "size": 1370102
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.20/Modpack-Teste-mods-2.3.20.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.21/Modpack-Teste-mods-2.3.21.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.20/Modpack-Teste-overrides-2.3.20.zip",
-   "tag": "modpack-teste-v2.3.20",
-   "version": "2.3.20"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.21/Modpack-Teste-overrides-2.3.21.zip",
+   "tag": "modpack-teste-v2.3.21",
+   "version": "2.3.21"
   }
  ],
- "updated_at": "2026-12-15T16:15:38.559514-03:00",
+ "updated_at": "2026-12-15T16:37:56.817823-03:00",
  "version": 1
 }
