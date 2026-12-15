@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.4 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Morcego de Caverna fidelizado a previa aprovada: roxo escuro, asas grandes em dois segmentos, olhos e boca ciano brilhantes, orelhas altas e presas. Animacoes: bater de asas, mergulho de ataque e pendurar no teto de cabeca pra baixo. Clerigo, Necromante, Slime e Rato intocados.",
-   "id": "github:modpack-teste-v2.3.4",
+   "description": "Modpack Teste 2.3.5 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Capricho nas ASAS do Morcego de Caverna, o mais perto da previa aprovada: envergadura maior, membrana em paineis inclinados com borda traseira recortada em leque, ossos dos dedos radiando, osso grosso na borda de ataque com cotovelo e garrinha, degrade violeta/roxo escuro/magenta com veios em leque e batida mais bonita (descida forte, dobra da ponta na subida, diedro em V). Clerigo, Necromante, Slime e Rato intocados.",
+   "id": "github:modpack-teste-v2.3.5",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.4/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.5/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.3.jar",
-     "sha1": "c425a7b604dfb957fdf931132213abaa75320db5",
-     "size": 764627
+     "filename": "jaca-atributos-2.3.5.jar",
+     "sha1": "5195a0ed05f4c2c00ba1259f006eef925c7d9f49",
+     "size": 787327
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,11 +73,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.4/Modpack-Teste-mods-2.3.4.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.5/Modpack-Teste-mods-2.3.5.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.4/Modpack-Teste-overrides-2.3.4.zip",
-   "tag": "modpack-teste-v2.3.4",
-   "version": "2.3.4"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.5/Modpack-Teste-overrides-2.3.5.zip",
+   "tag": "modpack-teste-v2.3.5",
+   "version": "2.3.5"
   }
  ],
  "updated_at": "2026-12-14T16:09:19.243885-03:00",
