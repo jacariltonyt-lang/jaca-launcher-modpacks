@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.22 — Machado do Hobgoblin refeito (lâmina barbuda, cabo longo e pegada certa)",
-   "id": "github:modpack-teste-v2.3.22",
+   "description": "Modpack Teste 2.3.23 — sem blocos de osso (só o crânio), tocha goblin vanilla de chama verde, bandeira e couro refeitos",
+   "id": "github:modpack-teste-v2.3.23",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.22/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.23/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.22.jar",
-     "sha1": "93e75740a7d85c54ef730697625a4c2f7f5bfc9c",
-     "size": 1370295
+     "filename": "jaca-atributos-2.3.23.jar",
+     "sha1": "7311b95df030e8472e55060affd2589905e3c0cc",
+     "size": 1364219
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.22/Modpack-Teste-mods-2.3.22.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.23/Modpack-Teste-mods-2.3.23.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.22/Modpack-Teste-overrides-2.3.22.zip",
-   "tag": "modpack-teste-v2.3.22",
-   "version": "2.3.22"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.23/Modpack-Teste-overrides-2.3.23.zip",
+   "tag": "modpack-teste-v2.3.23",
+   "version": "2.3.23"
   }
  ],
- "updated_at": "2026-12-15T17:04:21.591995-03:00",
+ "updated_at": "2026-12-15T17:24:14.404259-03:00",
  "version": 1
 }
