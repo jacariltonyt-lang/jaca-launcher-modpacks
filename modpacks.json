@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.14 — Goblin Guerreiro (linha de frente com escudo, obedece ao Hobgoblin) + ovo de invocação",
-   "id": "github:modpack-teste-v2.3.14",
+   "description": "Modpack Teste 2.3.15 — Goblin Arqueiro",
+   "id": "github:modpack-teste-v2.3.15",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.14/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.15/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.14.jar",
-     "sha1": "9d8a19067f5a0979a7a38e458fc05c81cfedba6f",
-     "size": 1104300
+     "filename": "jaca-atributos-2.3.15.jar",
+     "sha1": "40d2c407e59887f7f35529208302e28085bd2466",
+     "size": 1132541
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.14/Modpack-Teste-mods-2.3.14.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.15/Modpack-Teste-mods-2.3.15.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.14/Modpack-Teste-overrides-2.3.14.zip",
-   "tag": "modpack-teste-v2.3.14",
-   "version": "2.3.14"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.15/Modpack-Teste-overrides-2.3.15.zip",
+   "tag": "modpack-teste-v2.3.15",
+   "version": "2.3.15"
   }
  ],
- "updated_at": "2026-12-15T12:12:04.778974-03:00",
+ "updated_at": "2026-12-15T12:33:04.941434-03:00",
  "version": 1
 }
