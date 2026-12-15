@@ -32,8 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.3 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Rato Gigante 2x maior (modelo e hitbox proporcionais: 1,7x1,6), vida 8 -> 16, dano 2 -> 4, XP base 3 -> 5 e resistencia a empurrao pela massa, sem virar boss. Clerigo, Necromante e Slime intocados.",
+   "description": "Modpack Teste 2.3.4 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Morcego de Caverna fidelizado a previa aprovada: roxo escuro, asas grandes em dois segmentos, olhos e boca ciano brilhantes, orelhas altas e presas. Animacoes: bater de asas, mergulho de ataque e pendurar no teto de cabeca pra baixo. Clerigo, Necromante, Slime e Rato intocados.",
+   "id": "github:modpack-teste-v2.3.4",
    "instance_id": "modpack-teste",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.4/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -71,13 +73,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.3/Modpack-Teste-mods-2.3.3.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.4/Modpack-Teste-mods-2.3.4.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.3/Modpack-Teste-overrides-2.3.3.zip",
-   "version": "2.3.3",
-   "id": "github:modpack-teste-v2.3.3",
-   "tag": "modpack-teste-v2.3.3",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.3/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.4/Modpack-Teste-overrides-2.3.4.zip",
+   "tag": "modpack-teste-v2.3.4",
+   "version": "2.3.4"
   }
  ],
  "updated_at": "2026-12-14T16:09:19.243885-03:00",
