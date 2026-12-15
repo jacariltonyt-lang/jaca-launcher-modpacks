@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.8 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Presas do Lobo Sombrio harmonizadas com o focinho (curtas, afuniladas, rentes a mandibula, como na arte). Esqueleto Saqueador fidelizado a arte aprovada: capuz e manto marrom rasgado com remendos, caveira quadriculada, costelas a mostra, capa rasgada ondulando, aljava com flechas nas costas, arco de verdade na mao, mira puxando a corda mantendo distancia. Coberturas sobre o personagem vivas: Danca das Sombras, Peso da Armadura, auras de chama e Susanoo acompanham passos, ataque, giro do tronco e da cabeca, com fluxo de energia subindo em espiral. Clerigo, Necromante, Slime, Rato, Morcego e Goblin intocados.",
-   "id": "github:modpack-teste-v2.3.8",
+   "description": "Modpack Teste 2.3.9 — Aranha Jovem fiel a arte: roxa, olhos ciano brilhantes, presas com veneno verde escorrendo, 8 pernas segmentadas com marcha tetrapode, salto de ataque e fuga com pouca vida. Mobs aprovados intactos.",
+   "id": "github:modpack-teste-v2.3.9",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.8/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.9/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.7.jar",
-     "sha1": "8887996f9f1207083a99c362fc4820115d552761",
-     "size": 816161
+     "filename": "jaca-atributos-2.3.9.jar",
+     "sha1": "cd794463f176fc3ab71d3eecf8438c3a24ca23e9",
+     "size": 843046
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.8/Modpack-Teste-mods-2.3.8.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.9/Modpack-Teste-mods-2.3.9.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.8/Modpack-Teste-overrides-2.3.8.zip",
-   "tag": "modpack-teste-v2.3.8",
-   "version": "2.3.8"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.9/Modpack-Teste-overrides-2.3.9.zip",
+   "tag": "modpack-teste-v2.3.9",
+   "version": "2.3.9"
   }
  ],
- "updated_at": "2026-12-14T16:09:19.243885-03:00",
+ "updated_at": "2026-12-15T00:25:03.040446-03:00",
  "version": 1
 }
