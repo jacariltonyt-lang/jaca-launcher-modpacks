@@ -1,7 +1,7 @@
 {
  "modpacks": [
   {
-   "description": "Reincarnação dos colegas 0.3.5 — Minecraft 1.21.1, NeoForge 21.1.268, 184 mods. Removido o FPS Reducer, que travava o jogo em 10 FPS quando a janela perdia o foco.",
+   "description": "Reincarna\u00e7\u00e3o dos colegas 0.3.5 \u2014 Minecraft 1.21.1, NeoForge 21.1.268, 184 mods. Removido o FPS Reducer, que travava o jogo em 10 FPS quando a janela perdia o foco.",
    "id": "github:v0.3.5",
    "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/manifest.json",
    "minecraft_version": "1.21.1",
@@ -10,13 +10,13 @@
     "version": "21.1.268"
    },
    "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/Reincarnacao-dos-colegas-mods-0.3.5.zip",
-   "name": "Reincarnação dos colegas",
+   "name": "Reincarna\u00e7\u00e3o dos colegas",
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/Reincarnacao-dos-colegas-overrides-0.3.5.zip",
    "tag": "v0.3.5",
    "version": "0.3.5"
   },
   {
-   "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
+   "description": "Aventuras e Desventuras dos Colegas 1.13.3 \u2014 Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
    "id": "github:aventuras-v1.13.3",
    "instance_id": "aventuras-e-desventuras-dos-colegas",
    "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/manifest.json",
@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.5 — Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Capricho nas ASAS do Morcego de Caverna, o mais perto da previa aprovada: envergadura maior, membrana em paineis inclinados com borda traseira recortada em leque, ossos dos dedos radiando, osso grosso na borda de ataque com cotovelo e garrinha, degrade violeta/roxo escuro/magenta com veios em leque e batida mais bonita (descida forte, dobra da ponta na subida, diedro em V). Clerigo, Necromante, Slime e Rato intocados.",
-   "id": "github:modpack-teste-v2.3.5",
+   "description": "Modpack Teste 2.3.6 \u2014 Minecraft 1.21.1, NeoForge 21.1.268, 6 mods. Goblin Saqueador fidelizado \u00e0 pr\u00e9via aprovada: verde, orelhas enormes pontudas, t\u00fanica de couro com corda cruzada, adaga serrilhada e saco de saque transbordando ouro, esmeralda, rubi e moedas nas costas. Corre inclinado com o saco balan\u00e7ando, ataca cortando com a adaga e, ao roubar da hotbar, foge olhando pra tr\u00e1s com o item roubado vis\u00edvel na m\u00e3o. Cl\u00e9rigo, Necromante, Slime, Rato e Morcego intocados.",
+   "id": "github:modpack-teste-v2.3.6",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.5/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.6/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -73,11 +73,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.5/Modpack-Teste-mods-2.3.5.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.6/Modpack-Teste-mods-2.3.6.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.5/Modpack-Teste-overrides-2.3.5.zip",
-   "tag": "modpack-teste-v2.3.5",
-   "version": "2.3.5"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.6/Modpack-Teste-overrides-2.3.6.zip",
+   "tag": "modpack-teste-v2.3.6",
+   "version": "2.3.6"
   }
  ],
  "updated_at": "2026-12-14T16:09:19.243885-03:00",
