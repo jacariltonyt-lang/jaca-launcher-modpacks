@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.12 — 8 ovos de invocação dos mobs de tier baixo (arte aprovada recortada), clique direito spawna com nível, na aba de ovos do criativo.",
-   "id": "github:modpack-teste-v2.3.12",
+   "description": "Modpack Teste 2.3.13 — Hobgoblin elite (primeiro elite): gigante de couro com machadao, barra de boss, comanda goblins, ovo de invocacao",
+   "id": "github:modpack-teste-v2.3.13",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.12/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.13/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.12.jar",
-     "sha1": "083b5af6d6de73e4b701b2f659a9d18729026cbb",
-     "size": 1048195
+     "filename": "jaca-atributos-2.3.13.jar",
+     "sha1": "5e678f56ec93377ab9bf7d5b1c68418372802bc3",
+     "size": 1078110
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.12/Modpack-Teste-mods-2.3.12.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.13/Modpack-Teste-mods-2.3.13.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.12/Modpack-Teste-overrides-2.3.12.zip",
-   "tag": "modpack-teste-v2.3.12",
-   "version": "2.3.12"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.13/Modpack-Teste-overrides-2.3.13.zip",
+   "tag": "modpack-teste-v2.3.13",
+   "version": "2.3.13"
   }
  ],
- "updated_at": "2026-12-15T10:51:23.341654-03:00",
+ "updated_at": "2026-12-15T11:47:05.562996-03:00",
  "version": 1
 }
