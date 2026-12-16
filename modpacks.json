@@ -1,85 +1,85 @@
 {
-  "modpacks": [
+ "modpacks": [
+  {
+   "description": "Reincarnação dos colegas 0.3.7 — Minecraft 1.21.1, NeoForge 21.1.268, 185 mods. Atualizado o l2-ep-scaling para 1.0.3: mesmo bônus de Aura e Magicules por nível do L2 Hostility, agora com aviso privado no chat do bônus recebido e opção showBonusMessage na config.",
+   "id": "github:v0.3.7",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.7/manifest.json",
+   "minecraft_version": "1.21.1",
+   "modloader": {
+    "type": "neoforge",
+    "version": "21.1.268"
+   },
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.7/Reincarnacao-dos-colegas-mods-0.3.7.zip",
+   "name": "Reincarnação dos colegas",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.7/Reincarnacao-dos-colegas-overrides-0.3.7.zip",
+   "tag": "v0.3.7",
+   "version": "0.3.7"
+  },
+  {
+   "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
+   "id": "github:aventuras-v1.13.3",
+   "instance_id": "aventuras-e-desventuras-dos-colegas",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/manifest.json",
+   "minecraft_version": "1.21.1",
+   "modloader": {
+    "type": "neoforge",
+    "version": "21.1.268"
+   },
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-mods-1.13.3.zip",
+   "name": "Aventuras e Desventuras dos Colegas",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip",
+   "tag": "aventuras-v1.13.3",
+   "version": "1.13.3"
+  },
+  {
+   "description": "Modpack Teste 3.6.0 — Armaduras Linhas 2 e 3 completas (144 conjuntos no total) + correção da Tocha Goblin de parede. Constrói sobre a 3.5.0: o rework das runas (círculos novos, katakana) está preservado byte a byte.",
+   "id": "github:modpack-teste-v3.6.0",
+   "instance_id": "modpack-teste",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.0/manifest.json",
+   "minecraft_version": "1.21.1",
+   "modloader": {
+    "type": "neoforge",
+    "version": "21.1.268"
+   },
+   "mods": [
     {
-      "description": "Reincarnação dos colegas 0.3.7 — Minecraft 1.21.1, NeoForge 21.1.268, 185 mods. Atualizado o l2-ep-scaling para 1.0.3: mesmo bônus de Aura e Magicules por nível do L2 Hostility, agora com aviso privado no chat do bônus recebido e opção showBonusMessage na config.",
-      "id": "github:v0.3.7",
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.7/manifest.json",
-      "minecraft_version": "1.21.1",
-      "modloader": {
-        "type": "neoforge",
-        "version": "21.1.268"
-      },
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.7/Reincarnacao-dos-colegas-mods-0.3.7.zip",
-      "name": "Reincarnação dos colegas",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.7/Reincarnacao-dos-colegas-overrides-0.3.7.zip",
-      "tag": "v0.3.7",
-      "version": "0.3.7"
+     "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
+     "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+     "size": 738061
     },
     {
-      "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
-      "id": "github:aventuras-v1.13.3",
-      "instance_id": "aventuras-e-desventuras-dos-colegas",
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/manifest.json",
-      "minecraft_version": "1.21.1",
-      "modloader": {
-        "type": "neoforge",
-        "version": "21.1.268"
-      },
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-mods-1.13.3.zip",
-      "name": "Aventuras e Desventuras dos Colegas",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip",
-      "tag": "aventuras-v1.13.3",
-      "version": "1.13.3"
+     "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+     "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+     "size": 73938
     },
     {
-      "description": "Modpack Teste 3.5.0 — Rework das runas e circulos magicos: sistema novo em camadas leves com anel de katakana montado por codigo (frase propria por classe), contrarrotacao harmonica e pulso senoidal de alfa; substitui por completo o sistema antigo (texturas runas_* removidas do mod). Vale pras 6 classes com circulo: Mago, Cavaleiro Pesado, Arqueiro, Ladino, Clerigo e Necromante. Aprovacao provisoria do diretor: a leitura fina dos katakana fica pra confirmacao dele no PC.",
-      "id": "github:modpack-teste-v3.5.0",
-      "instance_id": "modpack-teste",
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.5.0/manifest.json",
-      "minecraft_version": "1.21.1",
-      "modloader": {
-        "type": "neoforge",
-        "version": "21.1.268"
-      },
-      "mods": [
-        {
-          "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
-          "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
-          "size": 738061
-        },
-        {
-          "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-          "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
-          "size": 73938
-        },
-        {
-          "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-          "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
-          "size": 1156673
-        },
-        {
-          "filename": "jaca-atributos-3.5.0.jar",
-          "sha1": "3397dba5d18483f58a48b44f7fd37c7f4c801dc2",
-          "size": 9672583
-        },
-        {
-          "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
-          "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
-          "size": 7104181
-        },
-        {
-          "filename": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
-          "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
-          "size": 347845
-        }
-      ],
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.5.0/Modpack-Teste-mods-3.5.0.zip",
-      "name": "Modpack Teste",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.5.0/Modpack-Teste-overrides-3.5.0.zip",
-      "tag": "modpack-teste-v3.5.0",
-      "version": "3.5.0"
+     "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+     "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+     "size": 1156673
+    },
+    {
+     "filename": "jaca-atributos-3.6.0.jar",
+     "sha1": "106b7637b4e058adaa18c6025dfd8077ede9dbb6",
+     "size": 23014298
+    },
+    {
+     "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+     "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+     "size": 7104181
+    },
+    {
+     "filename": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+     "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
+     "size": 347845
     }
-  ],
-  "updated_at": "2026-12-16T16:19:50.816966-03:00",
-  "version": 1
+   ],
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.0/Modpack-Teste-mods-3.6.0.zip",
+   "name": "Modpack Teste",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.0/Modpack-Teste-overrides-3.6.0.zip",
+   "tag": "modpack-teste-v3.6.0",
+   "version": "3.6.0"
+  }
+ ],
+ "updated_at": "2026-12-16T18:04:33.704480-03:00",
+ "version": 1
 }
