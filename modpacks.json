@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.1.0 — Capítulo 1 (parte 1): materiais da escada do Jaca's RPG no jogo: minérios, ligas, cristais em geodos e drops aprovados",
-   "id": "github:modpack-teste-v3.1.0",
+   "description": "Capítulo 1, parte 2: as ferramentas — picareta, machado, pá e enxada em 13 materiais (52 ferramentas) com as texturas aprovadas; mithril = netherite, A e S acima.",
+   "id": "github:modpack-teste-v3.2.0",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.1.0/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.2.0/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.1.0.jar",
-     "sha1": "7644e667f68d5746b388ced7152bc015a73e7553",
-     "size": 2178163
+     "filename": "jaca-atributos-3.2.0.jar",
+     "sha1": "55e5122f93767e0ea205d69c2c9dd4a0f2dd650f",
+     "size": 2261972
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.1.0/Modpack-Teste-mods-3.1.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.2.0/Modpack-Teste-mods-3.2.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.1.0/Modpack-Teste-overrides-3.1.0.zip",
-   "tag": "modpack-teste-v3.1.0",
-   "version": "3.1.0"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.2.0/Modpack-Teste-overrides-3.2.0.zip",
+   "tag": "modpack-teste-v3.2.0",
+   "version": "3.2.0"
   }
  ],
- "updated_at": "2026-12-16T06:22:52.077954-03:00",
+ "updated_at": "2026-12-16T06:44:49.235618-03:00",
  "version": 1
 }
