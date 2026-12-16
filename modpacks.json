@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.38 — Coerência e partículas: teclas reais no HUD, custos da tela K vindos do servidor, blocos goblin completos (fogo/tags/combustível/livro de receitas), legendas de todos os sons, config de HUD no cliente, opção de reduzir efeitos, cor-mestra única, rastro nas flechas do Arqueiro e partícula própria brilho tingível.",
-   "id": "github:modpack-teste-v2.3.38",
+   "description": "Modpack Teste 2.3.39 — Lobo Alfa remodelado com cicatriz nova, sons próprios das 8 classes, alma do Necromante nova, windup do Golpe Selvagem, spawn corrigido, telas acessíveis por teclado e estados de dano/morte",
+   "id": "github:modpack-teste-v2.3.39",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.38/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.39/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.38.jar",
-     "sha1": "fb56ef9d467b7f7c4d92fc7da070c2a70a704598",
-     "size": 1655176
+     "filename": "jaca-atributos-2.3.39.jar",
+     "sha1": "b372fe213277767d1d0170257d89703ed0da6ddf",
+     "size": 2056886
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.38/Modpack-Teste-mods-2.3.38.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.39/Modpack-Teste-mods-2.3.39.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.38/Modpack-Teste-overrides-2.3.38.zip",
-   "tag": "modpack-teste-v2.3.38",
-   "version": "2.3.38"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.39/Modpack-Teste-overrides-2.3.39.zip",
+   "tag": "modpack-teste-v2.3.39",
+   "version": "2.3.39"
   }
  ],
- "updated_at": "2026-12-16T02:23:47.380609-03:00",
+ "updated_at": "2026-12-16T02:58:29.546941-03:00",
  "version": 1
 }
