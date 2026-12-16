@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.34 — Aranha Matriarca (elite): modelo do Claude detalhado ate a arte, filhotes e teia em area",
-   "id": "github:modpack-teste-v2.3.34",
+   "description": "Modpack Teste 2.3.35 — pacote de bugs pequenos da inspecao geral (itens 1, 2, 3, 5 e 7)",
+   "id": "github:modpack-teste-v2.3.35",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.34/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.35/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.34.jar",
-     "sha1": "1b7a161559c334890ce63eb363fd5476549a032d",
-     "size": 1572349
+     "filename": "jaca-atributos-2.3.35.jar",
+     "sha1": "5e77788d92def30a18e6241a561f60a71a1c1acc",
+     "size": 1628887
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.34/Modpack-Teste-mods-2.3.34.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.35/Modpack-Teste-mods-2.3.35.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.34/Modpack-Teste-overrides-2.3.34.zip",
-   "tag": "modpack-teste-v2.3.34",
-   "version": "2.3.34"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.35/Modpack-Teste-overrides-2.3.35.zip",
+   "tag": "modpack-teste-v2.3.35",
+   "version": "2.3.35"
   }
  ],
- "updated_at": "2026-12-15T21:34:48.368652-03:00",
+ "updated_at": "2026-12-15T22:32:10.164349-03:00",
  "version": 1
 }
