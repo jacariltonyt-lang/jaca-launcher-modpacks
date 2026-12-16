@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Capítulo 1 (armas): as 6 famílias aprovadas — espada, machado de guerra, lança, arco, besta e maça — nos 13 materiais da escada, com os números da régua por rank e aba própria de Armas no criativo.",
-   "id": "github:modpack-teste-v3.3.0",
+   "description": "Capítulo 1 (armas): adaga nova nos 13 materiais — a arma rápida de estocada do Ladino (dano um pouco abaixo da espada, velocidade bem maior) — e a lança com cabo comprido na mão do jogador (exibição maior aprovada).",
+   "id": "github:modpack-teste-v3.3.1",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.0/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.1/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.3.0.jar",
-     "sha1": "d52e2b62626867781de5064ccaab968278e8db03",
-     "size": 2484131
+     "filename": "jaca-atributos-3.3.1.jar",
+     "sha1": "d3efd84b2cc4325486b7b4e4857a1d93cdf3f464",
+     "size": 2505855
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.0/Modpack-Teste-mods-3.3.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.1/Modpack-Teste-mods-3.3.1.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.0/Modpack-Teste-overrides-3.3.0.zip",
-   "tag": "modpack-teste-v3.3.0",
-   "version": "3.3.0"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.1/Modpack-Teste-overrides-3.3.1.zip",
+   "tag": "modpack-teste-v3.3.1",
+   "version": "3.3.1"
   }
  ],
- "updated_at": "2026-12-16T07:31:59.394509-03:00",
+ "updated_at": "2026-12-16T08:05:50.622308-03:00",
  "version": 1
 }
