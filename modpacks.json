@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Telegrafia: windup melee, runa do Mago sincronizada ao cast, aviso de area e especiais de elite com preparo",
-   "id": "github:modpack-teste-v2.3.36",
+   "description": "Circulo de runas com fases (surge fechando, pulso, dissolve expandindo, sigilo parado), easing de verdade nos mobs nao-congelados, fase por vida na Matriarca e no Rei, glow minimo da Matriarca",
+   "id": "github:modpack-teste-v2.3.37",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.36/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.37/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.36.jar",
-     "sha1": "6208e76586000461ee0f47fb1d398d9c6d1c4ac5",
-     "size": 1635880
+     "filename": "jaca-atributos-2.3.37.jar",
+     "sha1": "9a4e74eda841e1522829107ed6b8a7a2cf0421b1",
+     "size": 1640832
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.36/Modpack-Teste-mods-2.3.36.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.37/Modpack-Teste-mods-2.3.37.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.36/Modpack-Teste-overrides-2.3.36.zip",
-   "tag": "modpack-teste-v2.3.36",
-   "version": "2.3.36"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.37/Modpack-Teste-overrides-2.3.37.zip",
+   "tag": "modpack-teste-v2.3.37",
+   "version": "2.3.37"
   }
  ],
- "updated_at": "2026-12-15T22:55:54.689116-03:00",
+ "updated_at": "2026-12-15T23:19:17.386212-03:00",
  "version": 1
 }
