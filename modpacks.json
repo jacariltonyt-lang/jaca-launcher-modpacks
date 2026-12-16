@@ -32,10 +32,8 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.6.1 — Correção: rosto do personagem volta a aparecer nas armaduras (sai o cubo-cabeça do manequim de todos os modelos 3D)",
-   "id": "github:modpack-teste-v3.6.1",
+   "description": "Modpack Teste 3.7.0 — Armas mágicas completas: Cajado, Foco e Grimório em 13 materiais (39 itens), 3D na mão com ícone 2D no inventário, cristal do cajado flutuando e girando, grimório que abre ao conjurar, bônus de mana em foco e grimório",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.1/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +56,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.6.1.jar",
-     "sha1": "40e8a28a96bc35c32d5c8a75cec1301ffd954b59",
-     "size": 21342951
+     "filename": "jaca-atributos-3.7.0.jar",
+     "sha1": "55f8c321d5d16e455299e96f307c73229dc83325",
+     "size": 21761939
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,11 +71,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.1/Modpack-Teste-mods-3.6.1.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.7.0/Modpack-Teste-mods-3.7.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.1/Modpack-Teste-overrides-3.6.1.zip",
-   "tag": "modpack-teste-v3.6.1",
-   "version": "3.6.1"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.7.0/Modpack-Teste-overrides-3.7.0.zip",
+   "version": "3.7.0",
+   "id": "github:modpack-teste-v3.7.0",
+   "tag": "modpack-teste-v3.7.0",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.7.0/manifest.json"
   }
  ],
  "updated_at": "2026-12-16T18:52:11.960607-03:00",
