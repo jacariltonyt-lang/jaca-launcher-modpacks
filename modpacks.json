@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Capítulo 1 (organização): o criativo do Jaca's RPG separado em abas próprias — Minérios e Materiais, Cristais, Ferramentas, Drops de Monstros, Ovos de Spawn e Blocos Goblin — e as texturas corrigidas dos minérios aprovadas pelo diretor (fundos de pedra/ardósia do vanilla, prata sem estourar, blocos de metal nos mapas dos blocos do Minecraft).",
-   "id": "github:modpack-teste-v3.2.1",
+   "description": "Capítulo 1 (armas): as 6 famílias aprovadas — espada, machado de guerra, lança, arco, besta e maça — nos 13 materiais da escada, com os números da régua por rank e aba própria de Armas no criativo.",
+   "id": "github:modpack-teste-v3.3.0",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.2.1/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.0/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.2.1.jar",
-     "sha1": "33f0f5a2b4792bc8f05adcaae9387a9e3362caf2",
-     "size": 2266873
+     "filename": "jaca-atributos-3.3.0.jar",
+     "sha1": "d52e2b62626867781de5064ccaab968278e8db03",
+     "size": 2484131
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.2.1/Modpack-Teste-mods-3.2.1.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.0/Modpack-Teste-mods-3.3.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.2.1/Modpack-Teste-overrides-3.2.1.zip",
-   "tag": "modpack-teste-v3.2.1",
-   "version": "3.2.1"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.3.0/Modpack-Teste-overrides-3.3.0.zip",
+   "tag": "modpack-teste-v3.3.0",
+   "version": "3.3.0"
   }
  ],
- "updated_at": "2026-12-16T06:54:13.946162-03:00",
+ "updated_at": "2026-12-16T07:31:59.394509-03:00",
  "version": 1
 }
