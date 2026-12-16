@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 2.3.35 — pacote de bugs pequenos da inspecao geral (itens 1, 2, 3, 5 e 7)",
-   "id": "github:modpack-teste-v2.3.35",
+   "description": "Telegrafia: windup melee, runa do Mago sincronizada ao cast, aviso de area e especiais de elite com preparo",
+   "id": "github:modpack-teste-v2.3.36",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.35/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.36/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-2.3.35.jar",
-     "sha1": "5e77788d92def30a18e6241a561f60a71a1c1acc",
-     "size": 1628887
+     "filename": "jaca-atributos-2.3.36.jar",
+     "sha1": "6208e76586000461ee0f47fb1d398d9c6d1c4ac5",
+     "size": 1635880
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.35/Modpack-Teste-mods-2.3.35.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.36/Modpack-Teste-mods-2.3.36.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.35/Modpack-Teste-overrides-2.3.35.zip",
-   "tag": "modpack-teste-v2.3.35",
-   "version": "2.3.35"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v2.3.36/Modpack-Teste-overrides-2.3.36.zip",
+   "tag": "modpack-teste-v2.3.36",
+   "version": "2.3.36"
   }
  ],
- "updated_at": "2026-12-15T22:32:10.164349-03:00",
+ "updated_at": "2026-12-15T22:55:54.689116-03:00",
  "version": 1
 }
