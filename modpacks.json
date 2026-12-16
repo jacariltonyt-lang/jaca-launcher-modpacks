@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.0.0 — FECHAMENTO: varredura final de otimização do Jaca's RPG (tick de servos sem alocação à toa, varredura da matilha do Lobo Sombrio a cada 10 ticks, 109 texturas recomprimidas sem perda), sem mudar design nem visual aprovado",
-   "id": "github:modpack-teste-v3.0.0",
+   "description": "Modpack Teste 3.1.0 — Capítulo 1 (parte 1): materiais da escada do Jaca's RPG no jogo: minérios, ligas, cristais em geodos e drops aprovados",
+   "id": "github:modpack-teste-v3.1.0",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.0.0/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.1.0/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.0.0.jar",
-     "sha1": "84c9518b625db9e8243cdff687cd7b637724b22b",
-     "size": 2042400
+     "filename": "jaca-atributos-3.1.0.jar",
+     "sha1": "7644e667f68d5746b388ced7152bc015a73e7553",
+     "size": 2178163
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.0.0/Modpack-Teste-mods-3.0.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.1.0/Modpack-Teste-mods-3.1.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.0.0/Modpack-Teste-overrides-3.0.0.zip",
-   "tag": "modpack-teste-v3.0.0",
-   "version": "3.0.0"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.1.0/Modpack-Teste-overrides-3.1.0.zip",
+   "tag": "modpack-teste-v3.1.0",
+   "version": "3.1.0"
   }
  ],
- "updated_at": "2026-12-16T03:16:07.841388-03:00",
+ "updated_at": "2026-12-16T06:22:52.077954-03:00",
  "version": 1
 }
