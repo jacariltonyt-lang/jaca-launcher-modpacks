@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.6.0 — Armaduras Linhas 2 e 3 completas (144 conjuntos no total) + correção da Tocha Goblin de parede. Constrói sobre a 3.5.0: o rework das runas (círculos novos, katakana) está preservado byte a byte.",
-   "id": "github:modpack-teste-v3.6.0",
+   "description": "Modpack Teste 3.6.1 — Correção: rosto do personagem volta a aparecer nas armaduras (sai o cubo-cabeça do manequim de todos os modelos 3D)",
+   "id": "github:modpack-teste-v3.6.1",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.0/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.1/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -58,9 +58,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.6.0.jar",
-     "sha1": "106b7637b4e058adaa18c6025dfd8077ede9dbb6",
-     "size": 23014298
+     "filename": "jaca-atributos-3.6.1.jar",
+     "sha1": "40e8a28a96bc35c32d5c8a75cec1301ffd954b59",
+     "size": 21342951
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -73,13 +73,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.0/Modpack-Teste-mods-3.6.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.1/Modpack-Teste-mods-3.6.1.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.0/Modpack-Teste-overrides-3.6.0.zip",
-   "tag": "modpack-teste-v3.6.0",
-   "version": "3.6.0"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.6.1/Modpack-Teste-overrides-3.6.1.zip",
+   "tag": "modpack-teste-v3.6.1",
+   "version": "3.6.1"
   }
  ],
- "updated_at": "2026-12-16T18:04:33.704480-03:00",
+ "updated_at": "2026-12-16T18:52:11.960607-03:00",
  "version": 1
 }
