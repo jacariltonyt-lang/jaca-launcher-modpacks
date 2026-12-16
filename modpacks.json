@@ -1,19 +1,19 @@
 {
  "modpacks": [
   {
-   "description": "Reincarnação dos colegas 0.3.5 — Minecraft 1.21.1, NeoForge 21.1.268, 184 mods. Removido o FPS Reducer, que travava o jogo em 10 FPS quando a janela perdia o foco.",
-   "id": "github:v0.3.5",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/manifest.json",
+   "description": "Reincarnação dos colegas 0.3.6 — Minecraft 1.21.1, NeoForge 21.1.268, 185 mods. Adicionado o l2-ep-scaling: bônus de Aura e Magicules ao matar mobs, escalando com o nível do L2 Hostility.",
+   "id": "github:v0.3.6",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.6/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/Reincarnacao-dos-colegas-mods-0.3.5.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.6/Reincarnacao-dos-colegas-mods-0.3.6.zip",
    "name": "Reincarnação dos colegas",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.5/Reincarnacao-dos-colegas-overrides-0.3.5.zip",
-   "tag": "v0.3.5",
-   "version": "0.3.5"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.6/Reincarnacao-dos-colegas-overrides-0.3.6.zip",
+   "tag": "v0.3.6",
+   "version": "0.3.6"
   },
   {
    "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
