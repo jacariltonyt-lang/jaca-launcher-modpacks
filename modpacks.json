@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.9.3 — Ordem do diretor: TODOS os sons do Slime de Pântano voltaram a ser os sons ORIGINAIS do slime do Minecraft. Ambiente, pulo, dano e morte agora referenciam os eventos de som do próprio jogo (entity.slime.squish/jump/hurt/death) — nenhum arquivo de som copiado, é o som do jogo mesmo. As gravações CC0 escolhidas na 3.9.1 saíram do mod (ficam guardadas fora dele). O Rei Slime compartilha os mesmos eventos de som e acompanha a mudança. Todo o resto exatamente igual à 3.9.2.",
+   "description": "Modpack Teste 3.10.0 — Drops ligados no loot real dos mobs (comuns/elites/chefes) + 6 armas de mob dropáveis e usáveis, sem craft",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -56,9 +56,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.9.3.jar",
-     "sha1": "b6769f42250b04900726e1ad0ca1126f9d2edeb8",
-     "size": 21886703
+     "filename": "jaca-atributos-3.10.0.jar",
+     "sha1": "4ac042e25e4ad031894b26c45e6eba76d1f06334",
+     "size": 21905623
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -71,15 +71,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.3/Modpack-Teste-mods-3.9.3.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.0/Modpack-Teste-mods-3.10.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.3/Modpack-Teste-overrides-3.9.3.zip",
-   "version": "3.9.3",
-   "id": "github:modpack-teste-v3.9.3",
-   "tag": "modpack-teste-v3.9.3",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.3/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.0/Modpack-Teste-overrides-3.10.0.zip",
+   "version": "3.10.0",
+   "id": "github:modpack-teste-v3.10.0",
+   "tag": "modpack-teste-v3.10.0",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.0/manifest.json"
   }
  ],
- "updated_at": "2026-12-17T12:32:01.901959-03:00",
+ "updated_at": "2026-12-17T12:48:59.506355-03:00",
  "version": 1
 }
