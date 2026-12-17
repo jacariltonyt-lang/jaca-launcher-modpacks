@@ -32,7 +32,7 @@
       "version": "1.13.3"
     },
     {
-      "description": "Slime de Pântano com sons REAIS escolhidos pelo diretor: saem os sons sintetizados antigos e entram gravações de foley de slime de verdade (pacote CC0 do rubberduck no OpenGameArt) — pulo/movimento, dano e morte, com o volume ajustado na integração (os arquivos originais eram baixos). Escolha dele: pulo = slime_01, dano = splash_06, morte = splash_01. O som de ambiente do slime segue o antigo por enquanto (não fez parte da escolha). Nada além dos 3 sons mudou.",
+      "description": "Armas mágicas viram armas de MAGO de verdade (ordem do diretor): cajado, foco e grimório NÃO causam mais dano corpo a corpo — o soco com elas não tira vida de ninguém (nada de mago de combate). O ataque delas agora é o DISPARO MÁGICO no botão de usar: um projétil na cor da sua classe (sem classe: azul arcano) que consome mana (cajado 4, foco 3, grimório 5), voa reto, ignora armadura e escala com Inteligência. O grimório abre ao disparar, igual ao conjurar. O buff de mana do foco/grimório continua. Bárbaro não dispara (a mana dele é Fúria).",
       "instance_id": "modpack-teste",
       "minecraft_version": "1.21.1",
       "modloader": {
@@ -56,9 +56,9 @@
           "size": 1156673
         },
         {
-          "filename": "jaca-atributos-3.9.1.jar",
-          "sha1": "103c16999eee1065704b1cbe441cb47b79931f1d",
-          "size": 21942670
+          "filename": "jaca-atributos-3.9.2.jar",
+          "sha1": "3e12281d2d2fd39233451e0d3f262029709830bc",
+          "size": 21949666
         },
         {
           "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -71,13 +71,13 @@
           "size": 347845
         }
       ],
-      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.1/Modpack-Teste-mods-3.9.1.zip",
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.2/Modpack-Teste-mods-3.9.2.zip",
       "name": "Modpack Teste",
-      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.1/Modpack-Teste-overrides-3.9.1.zip",
-      "version": "3.9.1",
-      "id": "github:modpack-teste-v3.9.1",
-      "tag": "modpack-teste-v3.9.1",
-      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.1/manifest.json"
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.2/Modpack-Teste-overrides-3.9.2.zip",
+      "version": "3.9.2",
+      "id": "github:modpack-teste-v3.9.2",
+      "tag": "modpack-teste-v3.9.2",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.9.2/manifest.json"
     }
   ],
   "updated_at": "2026-12-17T10:12:55.454532-03:00",
