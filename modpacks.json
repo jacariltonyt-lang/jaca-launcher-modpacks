@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.10.0 — Drops ligados no loot real dos mobs (comuns/elites/chefes) + 6 armas de mob dropáveis e usáveis, sem craft",
+   "description": "Armas de mob com o modelo do próprio mob",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -56,9 +56,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.10.0.jar",
-     "sha1": "4ac042e25e4ad031894b26c45e6eba76d1f06334",
-     "size": 21905623
+     "filename": "jaca-atributos-3.10.1.jar",
+     "sha1": "fb1f0f6c51d1d746b57c37e446fcb30f422081fe",
+     "size": 21905319
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -71,15 +71,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.0/Modpack-Teste-mods-3.10.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.1/Modpack-Teste-mods-3.10.1.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.0/Modpack-Teste-overrides-3.10.0.zip",
-   "version": "3.10.0",
-   "id": "github:modpack-teste-v3.10.0",
-   "tag": "modpack-teste-v3.10.0",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.0/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.1/Modpack-Teste-overrides-3.10.1.zip",
+   "version": "3.10.1",
+   "id": "github:modpack-teste-v3.10.1",
+   "tag": "modpack-teste-v3.10.1",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.10.1/manifest.json"
   }
  ],
- "updated_at": "2026-12-17T12:48:59.506355-03:00",
+ "updated_at": "2026-12-17T13:56:39.758758-03:00",
  "version": 1
 }
