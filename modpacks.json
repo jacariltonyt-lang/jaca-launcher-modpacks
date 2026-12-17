@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Fatia 1 do sistema de absorcao (redesign das armas lendarias): as 8 armas lendarias na Forma Inicial, indestrutiveis, com os modelos aprovados; tela da arma (J) com album das 6 formas do piloto e absorcao pelo inventario; troca de forma no radial do G com canalizacao de 1,5s; bonus de variedade (+4% dano/forma; Escudo +2 armadura e +2% dano/forma); Arco gera a propria flecha; Grimorio e Cajado com projetil basico sem mana e com recarga; os 6 drops unicos do piloto dropando dos mobs (50%, morte pelo jogador).",
+   "description": "Moedas proprias do jogo (cobre, prata, ouro e mitril, com conversao de 100x entre os degraus) e o primeiro NPC proprio do mod: o Ferreiro. Ele recebe encomendas das 52 ferramentas (fila de ate 3 por jogador, tempo de forja por faixa, icone dourado sobre a cabeca quando a encomenda fica pronta), conserta ferramentas por moedas e faz o cambio das moedas na propria tela. De dia atende; a noite descansa e nao atende. Por enquanto ele vem pelo ovo de invocacao ou pelo comando /ferreiro invocar, e as moedas pelo criativo (aba Jaca's RPG - Moedas); as fontes de moeda no sobrevivencia vem nos proximos capitulos da economia.",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -56,9 +56,9 @@
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.11.0.jar",
-     "sha1": "915f75783b34cf2d035d6295b33fd04293a236d8",
-     "size": 24524709
+     "filename": "jaca-atributos-3.12.0.jar",
+     "sha1": "639ec5efcc11f653f588f16252eb254f723c7fef",
+     "size": 24580315
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -71,13 +71,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.11.0/Modpack-Teste-mods-3.11.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.12.0/Modpack-Teste-mods-3.12.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.11.0/Modpack-Teste-overrides-3.11.0.zip",
-   "version": "3.11.0",
-   "id": "github:modpack-teste-v3.11.0",
-   "tag": "modpack-teste-v3.11.0",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.11.0/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.12.0/Modpack-Teste-overrides-3.12.0.zip",
+   "version": "3.12.0",
+   "id": "github:modpack-teste-v3.12.0",
+   "tag": "modpack-teste-v3.12.0",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.12.0/manifest.json"
   }
  ],
  "updated_at": "2026-12-17T18:29:19.056449-03:00",
