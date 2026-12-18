@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Displays das armas lendárias ajustados pelo diretor no Blockbench aplicados ao mod + correção dos textos de Inteligência",
+   "description": "Correções do relatório do diretor (teste da 3.21.0): item da forja normalizado, lendárias não empilham mais, animação de defesa do escudo refeita, moedas menores e coerentes, abas de drops unificadas, martelo do Ferreiro preso à mão e Saco de Moedas com 1000 por slot.",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -71,9 +71,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.21.0.jar",
-     "sha1": "d1732ecd9c6d1e645833ec04caf7a35738324e67",
-     "size": 4525937
+     "filename": "jaca-atributos-3.21.1.jar",
+     "sha1": "dec3df7dd30a295ec67ac6b1da1c6cee0002b3d6",
+     "size": 4540821
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -86,15 +86,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.0/Modpack-Teste-mods-3.21.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.1/Modpack-Teste-mods-3.21.1.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.0/Modpack-Teste-overrides-3.21.0.zip",
-   "version": "3.21.0",
-   "id": "github:modpack-teste-v3.21.0",
-   "tag": "modpack-teste-v3.21.0",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.0/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.1/Modpack-Teste-overrides-3.21.1.zip",
+   "version": "3.21.1",
+   "id": "github:modpack-teste-v3.21.1",
+   "tag": "modpack-teste-v3.21.1",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.1/manifest.json"
   }
  ],
- "updated_at": "2026-12-18T14:10:43.503873-03:00",
+ "updated_at": "2026-12-18T17:45:57.610952-03:00",
  "version": 1
 }
