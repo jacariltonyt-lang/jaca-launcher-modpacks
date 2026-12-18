@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Correções do relatório do diretor (teste da 3.21.0): item da forja normalizado, lendárias não empilham mais, animação de defesa do escudo refeita, moedas menores e coerentes, abas de drops unificadas, martelo do Ferreiro preso à mão e Saco de Moedas com 1000 por slot.",
+   "description": "Correção do item da forja (reprovada no teste da 3.21.1): removida a escala residual de 16x no renderizador do item — a forja agora tem tamanho normal na mão (1ª e 3ª pessoa), no ícone, dropada no chão e na moldura, comparável à fornalha vanilla. Bloco colocado intacto; todo o resto idêntico à 3.21.1.",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -71,9 +71,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.21.1.jar",
-     "sha1": "dec3df7dd30a295ec67ac6b1da1c6cee0002b3d6",
-     "size": 4540821
+     "filename": "jaca-atributos-3.21.2.jar",
+     "sha1": "3aa15eda02db56d5945cfb19137087907c304ad1",
+     "size": 4540717
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -86,15 +86,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.1/Modpack-Teste-mods-3.21.1.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.2/Modpack-Teste-mods-3.21.2.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.1/Modpack-Teste-overrides-3.21.1.zip",
-   "version": "3.21.1",
-   "id": "github:modpack-teste-v3.21.1",
-   "tag": "modpack-teste-v3.21.1",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.1/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.2/Modpack-Teste-overrides-3.21.2.zip",
+   "version": "3.21.2",
+   "id": "github:modpack-teste-v3.21.2",
+   "tag": "modpack-teste-v3.21.2",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.2/manifest.json"
   }
  ],
- "updated_at": "2026-12-18T17:45:57.610952-03:00",
+ "updated_at": "2026-12-18T18:30:14.114693-03:00",
  "version": 1
 }
