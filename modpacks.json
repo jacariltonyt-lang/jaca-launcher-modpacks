@@ -1,7 +1,7 @@
 {
  "modpacks": [
   {
-   "description": "Reincarna\u00e7\u00e3o dos colegas 0.3.8 \u2014 Minecraft 1.21.1, NeoForge 21.1.268, 185 mods. Atualizado o l2-ep-scaling para 1.0.4: o b\u00f4nus padr\u00e3o por n\u00edvel do L2 Hostility sobe de 0,1% para 1% (quem j\u00e1 tem config criada mant\u00e9m o valor dela) e o b\u00f4nus passa a respeitar os tetos de ganho de EP do pr\u00f3prio Tensura (gamerules MAX_AP_GAIN/MAX_MP_GAIN), sem passar deles.",
+   "description": "Reincarnação dos colegas 0.3.8 — Minecraft 1.21.1, NeoForge 21.1.268, 185 mods. Atualizado o l2-ep-scaling para 1.0.4: o bônus padrão por nível do L2 Hostility sobe de 0,1% para 1% (quem já tem config criada mantém o valor dela) e o bônus passa a respeitar os tetos de ganho de EP do próprio Tensura (gamerules MAX_AP_GAIN/MAX_MP_GAIN), sem passar deles.",
    "id": "github:v0.3.8",
    "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.8/manifest.json",
    "minecraft_version": "1.21.1",
@@ -10,13 +10,13 @@
     "version": "21.1.268"
    },
    "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.8/Reincarnacao-dos-colegas-mods-0.3.8.zip",
-   "name": "Reincarna\u00e7\u00e3o dos colegas",
+   "name": "Reincarnação dos colegas",
    "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.8/Reincarnacao-dos-colegas-overrides-0.3.8.zip",
    "tag": "v0.3.8",
    "version": "0.3.8"
   },
   {
-   "description": "Aventuras e Desventuras dos Colegas 1.13.3 \u2014 Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
+   "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
    "id": "github:aventuras-v1.13.3",
    "instance_id": "aventuras-e-desventuras-dos-colegas",
    "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/manifest.json",
@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.15.0 \u2014 Oficina do Ferreiro: martelo pr\u00f3prio (s\u00f3 na m\u00e3o dele enquanto trabalha), bigorna pr\u00f3pria (\u00e9 nela que ele martela) e forja 1\u00d71 de cen\u00e1rio no posto que ele monta ao ser invocado; anima\u00e7\u00f5es de trabalho refeitas com peso (levantar, bater, inspecionar o metal, ritmo irregular). Forja \u00e9 s\u00f3 cen\u00e1rio por enquanto \u2014 sem sistema de forja, como decidido.",
+   "description": "Bibliotecas de fundação: PlayerAnimator (já presente), Patchouli, SmartBrainLib e GeckoLib entram no pacote e viram dependências declaradas do Jaca's RPG. Nenhum comportamento muda — é a base pras habilidades animadas, pro livro-guia, pra IA dos NPCs/elites e pros servos da Foice.",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -51,14 +51,29 @@
      "size": 73938
     },
     {
+     "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
+     "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
+     "size": 646777
+    },
+    {
      "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
      "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
      "size": 1156673
     },
     {
-     "filename": "jaca-atributos-3.15.0.jar",
-     "sha1": "91a3f71809b9955cda69032c4215ef896c364a95",
-     "size": 24695392
+     "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+     "sha1": "0310135a01eeceefbc7f1ab017498a65f3ad6836",
+     "size": 391053
+    },
+    {
+     "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+     "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+     "size": 639024
+    },
+    {
+     "filename": "jaca-atributos-3.16.0.jar",
+     "sha1": "f129bae2005fe4dbc8dcea19ab6ffecdc0654cff",
+     "size": 24695449
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -71,15 +86,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.15.0/Modpack-Teste-mods-3.15.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.16.0/Modpack-Teste-mods-3.16.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.15.0/Modpack-Teste-overrides-3.15.0.zip",
-   "version": "3.15.0",
-   "id": "github:modpack-teste-v3.15.0",
-   "tag": "modpack-teste-v3.15.0",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.15.0/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.16.0/Modpack-Teste-overrides-3.16.0.zip",
+   "version": "3.16.0",
+   "id": "github:modpack-teste-v3.16.0",
+   "tag": "modpack-teste-v3.16.0",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.16.0/manifest.json"
   }
  ],
- "updated_at": "2026-12-17T20:40:07.456601-03:00",
+ "updated_at": "2026-12-17T23:05:55.518925-03:00",
  "version": 1
 }
