@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.17.0 — Correção de proporção da Bigorna do Ferreiro: a bigorna própria estava miniatura (65% da altura e metade da largura da bigorna vanilla). Agora segue a régua da bigorna vanilla: 16 de altura, mesa de 10 de largura, mesmo desenho aprovado (pé em degrau, cintura afunilada, mesa polida com furo, chifre em degraus). Colisão e altura das faíscas do Ferreiro ajustadas pra nova mesa. Nada mais muda.",
+   "description": "Modpack Teste 3.18.0 — Habilidades da Espada Lendária: kit completo (X/C/Z/V/R + assinatura B por forma), fundação de mana/cooldown/canalização, sons e VFX aprovados",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -71,9 +71,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.17.0.jar",
-     "sha1": "649f6600be7d77d793011273e1aa56acf2407819",
-     "size": 24695448
+     "filename": "jaca-atributos-3.18.0.jar",
+     "sha1": "31b678102015fcac96a703366a36f0537cfd84ec",
+     "size": 24743853
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -86,15 +86,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.17.0/Modpack-Teste-mods-3.17.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.18.0/Modpack-Teste-mods-3.18.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.17.0/Modpack-Teste-overrides-3.17.0.zip",
-   "version": "3.17.0",
-   "id": "github:modpack-teste-v3.17.0",
-   "tag": "modpack-teste-v3.17.0",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.17.0/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.18.0/Modpack-Teste-overrides-3.18.0.zip",
+   "version": "3.18.0",
+   "id": "github:modpack-teste-v3.18.0",
+   "tag": "modpack-teste-v3.18.0",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.18.0/manifest.json"
   }
  ],
- "updated_at": "2026-12-17T23:08:42.765116-03:00",
+ "updated_at": "2026-12-18T00:37:14.263720-03:00",
  "version": 1
 }
