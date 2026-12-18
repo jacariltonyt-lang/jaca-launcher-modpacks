@@ -71,9 +71,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.21.2.jar",
-     "sha1": "3aa15eda02db56d5945cfb19137087907c304ad1",
-     "size": 4540717
+     "filename": "jaca-atributos-3.22.0.jar",
+     "sha1": "dd6971d43207d03044786722052ba97483a3db4c",
+     "size": 5199612
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -86,13 +86,13 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.2/Modpack-Teste-mods-3.21.2.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.0/Modpack-Teste-mods-3.22.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.2/Modpack-Teste-overrides-3.21.2.zip",
-   "version": "3.21.2",
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.0/Modpack-Teste-overrides-3.22.0.zip",
+   "version": "3.22.0",
    "id": "github:modpack-teste-v3.21.2",
    "tag": "modpack-teste-v3.21.2",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.21.2/manifest.json"
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.0/manifest.json"
   }
  ],
  "updated_at": "2026-12-18T18:30:14.114693-03:00",
