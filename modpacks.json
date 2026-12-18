@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.18.0 — Habilidades da Espada Lendária: kit completo (X/C/Z/V/R + assinatura B por forma), fundação de mana/cooldown/canalização, sons e VFX aprovados",
+   "description": "Encaixe das armas lendárias: mão fecha no cabo de verdade e hotbar centralizada — nenhum modelo mudou, só a exibição. Escudo de frente, lança e cajado em pé na mão.",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -71,9 +71,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.18.0.jar",
-     "sha1": "31b678102015fcac96a703366a36f0537cfd84ec",
-     "size": 24743853
+     "filename": "jaca-atributos-3.19.0.jar",
+     "sha1": "0d74fce6264e9839725fb9bd75410b766fb5b9b3",
+     "size": 24745677
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -86,15 +86,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.18.0/Modpack-Teste-mods-3.18.0.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.19.0/Modpack-Teste-mods-3.19.0.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.18.0/Modpack-Teste-overrides-3.18.0.zip",
-   "version": "3.18.0",
-   "id": "github:modpack-teste-v3.18.0",
-   "tag": "modpack-teste-v3.18.0",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.18.0/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.19.0/Modpack-Teste-overrides-3.19.0.zip",
+   "version": "3.19.0",
+   "id": "github:modpack-teste-v3.19.0",
+   "tag": "modpack-teste-v3.19.0",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.19.0/manifest.json"
   }
  ],
- "updated_at": "2026-12-18T00:37:14.263720-03:00",
+ "updated_at": "2026-12-18T01:38:00.288262-03:00",
  "version": 1
 }
