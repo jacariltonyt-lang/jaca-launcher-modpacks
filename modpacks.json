@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "Modpack Teste 3.22.1 — Furtividade da Adaga: invisibilidade pra todos (decisão do diretor, 2026-12-18)",
+   "description": "Correcoes: martelo do Ferreiro na mao de verdade + radial (G) com mouse livre",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -71,9 +71,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.22.1.jar",
-     "sha1": "1834e21348be4c00e185683402b1bd795928cf88",
-     "size": 5200619
+     "filename": "jaca-atributos-3.22.2.jar",
+     "sha1": "6001de565d8da30d92a33a8ef7325c42cb3795c8",
+     "size": 5173056
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -86,15 +86,15 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.1/Modpack-Teste-mods-3.22.1.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.2/Modpack-Teste-mods-3.22.2.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.1/Modpack-Teste-overrides-3.22.1.zip",
-   "version": "3.22.1",
-   "id": "github:modpack-teste-v3.22.1",
-   "tag": "modpack-teste-v3.22.1",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.1/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.2/Modpack-Teste-overrides-3.22.2.zip",
+   "version": "3.22.2",
+   "id": "github:modpack-teste-v3.22.2",
+   "tag": "modpack-teste-v3.22.2",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.2/manifest.json"
   }
  ],
- "updated_at": "2026-12-18T20:37:31.064248-03:00",
+ "updated_at": "2026-12-18T22:13:24.597104-03:00",
  "version": 1
 }
