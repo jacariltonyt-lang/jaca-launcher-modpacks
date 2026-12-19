@@ -32,7 +32,7 @@
    "version": "1.13.3"
   },
   {
-   "description": "HUD Fatia 1: SP pros kits lendarios, medalhao da arma, barras de cristal, Livro de Formas (absorcao por descoberta), maestria por forma",
+   "description": "Integracao central: NPCs Fatia 1 (povoamento das vilas, Guilda e Mercador), tela de escolha da arma lendaria + Livro das Nove Armas, correcao do dano melee dos mobs (Goblin Guerreiro) e 2 ativas desde a Forma Inicial nas 9 armas",
    "instance_id": "modpack-teste",
    "minecraft_version": "1.21.1",
    "modloader": {
@@ -46,9 +46,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.22.3.jar",
-     "sha1": "50462614d65b2f28a10996726eb1236f222acfcd",
-     "size": 5230787
+     "filename": "jaca-atributos-3.22.4.jar",
+     "sha1": "d53ea9d33c57e9ab9de8f8afa4ababa31eb68871",
+     "size": 5410539
     },
     {
      "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
@@ -86,13 +86,13 @@
      "size": 391053
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.3/Modpack-Teste-mods-3.22.3.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.4/Modpack-Teste-mods-3.22.4.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.3/Modpack-Teste-overrides-3.22.3.zip",
-   "version": "3.22.3",
-   "id": "github:modpack-teste-v3.22.3",
-   "tag": "modpack-teste-v3.22.3",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.3/manifest.json"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.4/Modpack-Teste-overrides-3.22.4.zip",
+   "version": "3.22.4",
+   "id": "github:modpack-teste-v3.22.4",
+   "tag": "modpack-teste-v3.22.4",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.4/manifest.json"
   }
  ],
  "updated_at": "2026-12-18T23:51:26.649386-03:00",
