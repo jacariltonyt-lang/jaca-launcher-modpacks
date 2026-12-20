@@ -1,19 +1,19 @@
 {
  "modpacks": [
   {
-   "description": "Reincarnação dos colegas 0.3.8 — Minecraft 1.21.1, NeoForge 21.1.268, 185 mods. Atualizado o l2-ep-scaling para 1.0.4: o bônus padrão por nível do L2 Hostility sobe de 0,1% para 1% (quem já tem config criada mantém o valor dela) e o bônus passa a respeitar os tetos de ganho de EP do próprio Tensura (gamerules MAX_AP_GAIN/MAX_MP_GAIN), sem passar deles.",
-   "id": "github:v0.3.8",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.8/manifest.json",
+   "description": "Reincarnação dos colegas 0.3.9 — Minecraft 1.21.1, NeoForge 21.1.268, 186 mods. Adicionado o Spawner Cage (1.0.0, de Chillbro): jogue a gaiola em qualquer mob para capturá-lo e receber o spawner dele como item; o spawner pode ser colocado em qualquer lugar, até no survival sem op.",
+   "id": "github:v0.3.9",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
     "version": "21.1.268"
    },
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.8/Reincarnacao-dos-colegas-mods-0.3.8.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/Reincarnacao-dos-colegas-mods-0.3.9.zip",
    "name": "Reincarnação dos colegas",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.8/Reincarnacao-dos-colegas-overrides-0.3.8.zip",
-   "tag": "v0.3.8",
-   "version": "0.3.8"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/Reincarnacao-dos-colegas-overrides-0.3.9.zip",
+   "tag": "v0.3.9",
+   "version": "0.3.9"
   },
   {
    "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
