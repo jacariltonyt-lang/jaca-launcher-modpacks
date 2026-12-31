@@ -32,10 +32,10 @@
    "version": "1.13.3"
   },
   {
-   "description": "Combo v2 (ordem do diretor apos o reteste da 3.22.6): as 12 animacoes de combo da Espada e do Machado foram refeitas pose a pose, com crivo de camera lenta, e a primeira pessoa agora mostra o modelo animado de verdade - antes era so o swing vanilla. Atencao: em 1a pessoa, no enrolamento por cima da cabeca, o Machado sai pelo topo da tela por ~0,3s; achatar ou nao e decisao do diretor no reteste.",
-   "id": "github:modpack-teste-v3.22.7",
+   "description": "Programa Grande do Jaca's RPG (lancamento unico autorizado pelo diretor): as 9 armas lendarias com animacoes de tecnica real e formas absorvidas em placas 3D, absorcao em lote, trava de familia e Copia de Armas, 144 assinaturas, hostis vanilla removidos fora do Nether/End, dificuldade x1.3, dungeons E-S com portais, arenas, combos, XP universal com HUD e Altar do Renascimento. Texturas das lendarias em 256x256.",
+   "id": "github:modpack-teste-v3.22.8",
    "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.7/manifest.json",
+   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.8/manifest.json",
    "minecraft_version": "1.21.1",
    "modloader": {
     "type": "neoforge",
@@ -73,9 +73,9 @@
      "size": 639024
     },
     {
-     "filename": "jaca-atributos-3.22.7.jar",
-     "sha1": "6f124556b5e378d65d173ea513656d8e4565b772",
-     "size": 6326283
+     "filename": "jaca-atributos-3.22.8.jar",
+     "sha1": "fa5f43a85343cf1dabd5f5d5f360c26fece80556",
+     "size": 27795573
     },
     {
      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -88,11 +88,11 @@
      "size": 347845
     }
    ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.7/Modpack-Teste-mods-3.22.7.zip",
+   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.8/Modpack-Teste-mods-3.22.8.zip",
    "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.7/Modpack-Teste-overrides-3.22.7.zip",
-   "tag": "modpack-teste-v3.22.7",
-   "version": "3.22.7"
+   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.8/Modpack-Teste-overrides-3.22.8.zip",
+   "tag": "modpack-teste-v3.22.8",
+   "version": "3.22.8"
   }
  ],
  "updated_at": "2026-12-18T23:51:26.649386-03:00",
