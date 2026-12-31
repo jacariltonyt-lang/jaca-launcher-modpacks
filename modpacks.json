@@ -1,100 +1,100 @@
 {
- "modpacks": [
-  {
-   "description": "Reincarnação dos colegas 0.3.9 — Minecraft 1.21.1, NeoForge 21.1.268, 186 mods. Adicionado o Spawner Cage (1.0.0, de Chillbro): jogue a gaiola em qualquer mob para capturá-lo e receber o spawner dele como item; o spawner pode ser colocado em qualquer lugar, até no survival sem op.",
-   "id": "github:v0.3.9",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/manifest.json",
-   "minecraft_version": "1.21.1",
-   "modloader": {
-    "type": "neoforge",
-    "version": "21.1.268"
-   },
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/Reincarnacao-dos-colegas-mods-0.3.9.zip",
-   "name": "Reincarnação dos colegas",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/Reincarnacao-dos-colegas-overrides-0.3.9.zip",
-   "tag": "v0.3.9",
-   "version": "0.3.9"
-  },
-  {
-   "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
-   "id": "github:aventuras-v1.13.3",
-   "instance_id": "aventuras-e-desventuras-dos-colegas",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/manifest.json",
-   "minecraft_version": "1.21.1",
-   "modloader": {
-    "type": "neoforge",
-    "version": "21.1.268"
-   },
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-mods-1.13.3.zip",
-   "name": "Aventuras e Desventuras dos Colegas",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip",
-   "tag": "aventuras-v1.13.3",
-   "version": "1.13.3"
-  },
-  {
-   "description": "Programa Grande do Jaca's RPG (lancamento unico autorizado pelo diretor): as 9 armas lendarias com animacoes de tecnica real e formas absorvidas em placas 3D, absorcao em lote, trava de familia e Copia de Armas, 144 assinaturas, hostis vanilla removidos fora do Nether/End, dificuldade x1.3, dungeons E-S com portais, arenas, combos, XP universal com HUD e Altar do Renascimento. Texturas das lendarias em 256x256.",
-   "id": "github:modpack-teste-v3.22.8",
-   "instance_id": "modpack-teste",
-   "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.8/manifest.json",
-   "minecraft_version": "1.21.1",
-   "modloader": {
-    "type": "neoforge",
-    "version": "21.1.268"
-   },
-   "mods": [
+  "modpacks": [
     {
-     "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
-     "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
-     "size": 738061
+      "description": "Reincarnação dos colegas 0.3.9 — Minecraft 1.21.1, NeoForge 21.1.268, 186 mods. Adicionado o Spawner Cage (1.0.0, de Chillbro): jogue a gaiola em qualquer mob para capturá-lo e receber o spawner dele como item; o spawner pode ser colocado em qualquer lugar, até no survival sem op.",
+      "id": "github:v0.3.9",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/manifest.json",
+      "minecraft_version": "1.21.1",
+      "modloader": {
+        "type": "neoforge",
+        "version": "21.1.268"
+      },
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/Reincarnacao-dos-colegas-mods-0.3.9.zip",
+      "name": "Reincarnação dos colegas",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/v0.3.9/Reincarnacao-dos-colegas-overrides-0.3.9.zip",
+      "tag": "v0.3.9",
+      "version": "0.3.9"
     },
     {
-     "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-     "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
-     "size": 73938
+      "description": "Aventuras e Desventuras dos Colegas 1.13.3 — Minecraft 1.21.1, NeoForge 21.1.268, 106 mods. Mod proprio Jaca Atributos (nivel 1-100, 3 pontos/nivel, teto 125, marcos 50/100/125, tela no K com rosto da skin; arvore de classe na tecla P), respec na Helena com tres travas subindo teto +27 ate 208, rank de aventureiro E-S com prova de trofeu so-drop-de-mob, Helena conversa e Comprador da Guilda. Armas por classe: adagas, arcos, bestas, escudos, shurikens e mais por material na forja com projeto de nome exato, armaduras novas. Sai Inventory Profiles Next (setas roxas), entra Inventory Tweaks. 1.13.3: mundo novo SEMPRE nasce na Cidade do Spawn (teleporte de primeira entrada, resgate de mundo sem cidade, fallback garantido, gelo rejeitado na escolha do local).",
+      "id": "github:aventuras-v1.13.3",
+      "instance_id": "aventuras-e-desventuras-dos-colegas",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/manifest.json",
+      "minecraft_version": "1.21.1",
+      "modloader": {
+        "type": "neoforge",
+        "version": "21.1.268"
+      },
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-mods-1.13.3.zip",
+      "name": "Aventuras e Desventuras dos Colegas",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/aventuras-v1.13.3/Aventuras-e-Desventuras-overrides-1.13.3.zip",
+      "tag": "aventuras-v1.13.3",
+      "version": "1.13.3"
     },
     {
-     "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
-     "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
-     "size": 646777
-    },
-    {
-     "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-     "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
-     "size": 1156673
-    },
-    {
-     "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
-     "sha1": "0310135a01eeceefbc7f1ab017498a65f3ad6836",
-     "size": 391053
-    },
-    {
-     "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
-     "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
-     "size": 639024
-    },
-    {
-     "filename": "jaca-atributos-3.22.8.jar",
-     "sha1": "fa5f43a85343cf1dabd5f5d5f360c26fece80556",
-     "size": 27795573
-    },
-    {
-     "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
-     "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
-     "size": 7104181
-    },
-    {
-     "filename": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
-     "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
-     "size": 347845
+      "description": "Corrigida do Programa Grande do Jaca's RPG: radial de formas com abas (Comuns/Elites/Chefes/Minérios), portal de dungeon sem clique (entra andando, tipo Nether, sem arma na mão), descarga do Coração da Sentinela e reações de bloqueio corrigidas, barra de elite só perto do jogador (sem barra fantasma no spawn) e imunidade presa pós-reset corrigida. Texturas das lendárias em 256x256.",
+      "id": "github:modpack-teste-v3.22.9",
+      "instance_id": "modpack-teste",
+      "manifest_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.9/manifest.json",
+      "minecraft_version": "1.21.1",
+      "modloader": {
+        "type": "neoforge",
+        "version": "21.1.268"
+      },
+      "mods": [
+        {
+          "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
+          "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+          "size": 738061
+        },
+        {
+          "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+          "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+          "size": 73938
+        },
+        {
+          "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
+          "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
+          "size": 646777
+        },
+        {
+          "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+          "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+          "size": 1156673
+        },
+        {
+          "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+          "sha1": "0310135a01eeceefbc7f1ab017498a65f3ad6836",
+          "size": 391053
+        },
+        {
+          "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+          "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+          "size": 639024
+        },
+        {
+          "filename": "jaca-atributos-3.22.9.jar",
+          "sha1": "f8bcc492eaaa90716afff11f57d7a744ae7020a8",
+          "size": 27799938
+        },
+        {
+          "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+          "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+          "size": 7104181
+        },
+        {
+          "filename": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+          "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
+          "size": 347845
+        }
+      ],
+      "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.9/Modpack-Teste-mods-3.22.9.zip",
+      "name": "Modpack Teste",
+      "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.9/Modpack-Teste-overrides-3.22.9.zip",
+      "tag": "modpack-teste-v3.22.9",
+      "version": "3.22.9"
     }
-   ],
-   "mods_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.8/Modpack-Teste-mods-3.22.8.zip",
-   "name": "Modpack Teste",
-   "overrides_zip_url": "https://github.com/jacariltonyt-lang/jaca-launcher-modpacks/releases/download/modpack-teste-v3.22.8/Modpack-Teste-overrides-3.22.8.zip",
-   "tag": "modpack-teste-v3.22.8",
-   "version": "3.22.8"
-  }
- ],
- "updated_at": "2026-12-18T23:51:26.649386-03:00",
- "version": 1
+  ],
+  "updated_at": "2026-12-18T23:51:26.649386-03:00",
+  "version": 1
 }
